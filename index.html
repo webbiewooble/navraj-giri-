@@ -1,0 +1,722 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Navraj Giri | Personal Brand</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg: #FAFAF7;
+            --text: #1C1C1C;
+            --text-secondary: #6B6B6B;
+            --accent: #BFA27A;
+            --divider: #E8E5DF;
+            --max-width: 1100px;
+            --section-padding-mobile: 60px;
+            --section-padding-desktop: 100px;
+            --font-serif: 'Georgia', serif;
+            --font-sans: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: var(--bg);
+            color: var(--text);
+            font-family: var(--font-sans);
+            font-size: 15px;
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, .logo, .tagline {
+            font-family: var(--font-serif);
+            font-weight: 400;
+            line-height: 1.1;
+        }
+
+        h1 { font-size: 34px; margin-bottom: 24px; }
+        h2 { font-size: 26px; margin-bottom: 30px; }
+        h3 { font-size: 20px; margin-bottom: 16px; }
+
+        @media (min-width: 768px) {
+            h1 { font-size: 60px; }
+            h2 { font-size: 40px; }
+            body { font-size: 16px; }
+        }
+
+        .container {
+            width: 100%;
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding: 0 40px;
+        }
+
+        /* Header Styling */
+        header.container {
+            padding: 24px 40px;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 20px;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        .nav-links {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 16px;
+            list-style: none;
+        }
+
+        .nav-links li a {
+            font-size: 11px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: var(--text-secondary);
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .nav-links li a:hover {
+            color: var(--text);
+        }
+
+        @media (min-width: 768px) {
+            header.container {
+                flex-direction: row;
+                justify-content: space-between;
+            }
+        }
+
+        section {
+            padding: var(--section-padding-mobile) 0;
+        }
+
+        @media (min-width: 1024px) {
+            section {
+                padding: var(--section-padding-desktop) 0;
+            }
+        }
+
+        img {
+            width: 100%;
+            height: auto;
+            display: block;
+            transition: transform 0.8s cubic-bezier(0.165, 0.84, 0.44, 1);
+        }
+
+        .img-container {
+            overflow: hidden;
+            background-color: var(--divider);
+            border-radius: 2px;
+        }
+
+        .img-container:hover img {
+            transform: scale(1.05);
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 16px 32px;
+            border: 1px solid var(--text);
+            color: var(--text);
+            text-decoration: none;
+            font-size: 13px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            transition: all 0.3s ease;
+            margin-top: 20px;
+        }
+
+        .btn:hover {
+            background-color: var(--text);
+            color: var(--bg);
+        }
+
+        /* Animation Classes */
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 1.2s ease, transform 1.2s cubic-bezier(0.165, 0.84, 0.44, 1);
+        }
+
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Hero */
+        #hero {
+            padding-top: 40px;
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .hero-content {
+            padding-right: 0;
+        }
+
+        .tagline {
+            font-size: 18px;
+            color: var(--accent);
+            margin-bottom: 16px;
+            font-style: italic;
+        }
+
+        .hero-intro {
+            color: var(--text-secondary);
+            font-size: 15px;
+            line-height: 1.6;
+            max-width: 400px;
+            margin-bottom: 32px;
+        }
+
+        @media (min-width: 1024px) {
+            .hero-grid {
+                grid-template-columns: 1fr 1.2fr;
+            }
+            .hero-content {
+                padding-right: 20px;
+            }
+        }
+
+        /* About */
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .about-text {
+            color: var(--text-secondary);
+            line-height: 1.8;
+            font-size: 15px;
+        }
+
+        @media (min-width: 1024px) {
+            .about-grid {
+                grid-template-columns: 1.2fr 1fr;
+            }
+        }
+
+        /* Signature Style */
+        .style-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 60px;
+            border-top: 1px solid var(--divider);
+            padding-top: 60px;
+        }
+
+        .style-block {
+            text-align: center;
+        }
+
+        .accent-line {
+            width: 40px;
+            height: 1px;
+            background: var(--accent);
+            margin: 10px auto 20px;
+        }
+
+        .style-block h3 {
+            font-size: 18px;
+            margin-bottom: 8px;
+        }
+
+        .style-block p {
+            color: var(--text-secondary);
+            font-size: 13px;
+            line-height: 1.4;
+        }
+
+        @media (min-width: 1024px) {
+            .style-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+
+        /* Feature Image */
+        .full-width-feature {
+            padding: 0;
+            position: relative;
+        }
+
+        .feature-caption {
+            position: absolute;
+            bottom: 40px;
+            right: 40px;
+            color: #FFF;
+            font-family: var(--font-serif);
+            font-style: italic;
+            font-size: 15px;
+            background: rgba(28, 28, 28, 0.4);
+            padding: 12px 24px;
+            backdrop-filter: blur(10px);
+        }
+
+        /* Recipes */
+        .recipe-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 40px;
+        }
+
+        .recipe-card {
+            display: flex;
+            flex-direction: column;
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .recipe-info {
+            padding: 24px 0;
+        }
+
+        .recipe-name {
+            font-family: var(--font-serif);
+            font-size: 19px;
+            margin-bottom: 8px;
+        }
+
+        .recipe-desc {
+            color: var(--text-secondary);
+            font-size: 14px;
+            margin-bottom: 14px;
+            line-height: 1.4;
+        }
+
+        .recipe-meta {
+            font-size: 11px;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            color: var(--accent);
+            font-weight: 500;
+        }
+
+        @media (min-width: 640px) {
+            .recipe-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (min-width: 1024px) {
+            .recipe-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+
+        /* Featured Recipe */
+        .featured-recipe-box {
+            background-color: #FFF;
+            border: 1px solid var(--divider);
+            display: grid;
+            grid-template-columns: 1fr;
+        }
+
+        .featured-text {
+            padding: 40px;
+        }
+
+        .ingredients-list {
+            list-style: none;
+            margin-bottom: 40px;
+        }
+
+        .ingredients-list li {
+            padding: 12px 0;
+            border-bottom: 1px solid var(--divider);
+            font-size: 14px;
+            color: var(--text-secondary);
+        }
+
+        .steps-list {
+            counter-reset: steps;
+        }
+
+        .step-item {
+            display: flex;
+            gap: 24px;
+            margin-bottom: 32px;
+        }
+
+        .step-item::before {
+            counter-increment: steps;
+            content: counter(steps, decimal-leading-zero);
+            font-family: var(--font-serif);
+            color: var(--accent);
+            font-size: 20px;
+        }
+
+        .step-content p {
+            font-size: 14px;
+            color: var(--text-secondary);
+            line-height: 1.7;
+        }
+
+        @media (min-width: 1024px) {
+            .featured-recipe-box {
+                grid-template-columns: 1fr 1fr;
+            }
+            .featured-text {
+                padding: 60px;
+            }
+        }
+
+        /* Philosophy */
+        .philosophy-bar {
+            background-color: var(--text);
+            color: var(--bg);
+            padding: 80px 20px;
+            text-align: center;
+        }
+
+        .philosophy-bar blockquote {
+            font-family: var(--font-serif);
+            font-style: italic;
+            font-size: 24px;
+            letter-spacing: 0.5px;
+            max-width: 700px;
+            margin: 0 auto;
+            line-height: 1.5;
+        }
+
+        @media (min-width: 768px) {
+            .philosophy-bar blockquote {
+                font-size: 32px;
+            }
+        }
+
+        /* Contact */
+        .contact {
+            text-align: center;
+        }
+
+        .contact-links {
+            display: flex;
+            flex-direction: column;
+            gap: 30px;
+            margin-top: 50px;
+        }
+
+        .contact-link {
+            text-decoration: none;
+            color: var(--text);
+            font-size: 20px;
+            font-family: var(--font-serif);
+            transition: color 0.3s ease;
+            font-style: italic;
+        }
+
+        .contact-link:hover {
+            color: var(--accent);
+        }
+
+        @media (min-width: 768px) {
+            .contact-links {
+                flex-direction: row;
+                justify-content: center;
+                gap: 80px;
+            }
+        }
+
+        /* Footer */
+        footer {
+            padding: 80px 0;
+            border-top: 1px solid var(--divider);
+            text-align: center;
+        }
+
+        .footer-name {
+            font-family: var(--font-serif);
+            font-size: 20px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 12px;
+        }
+
+        .copyright {
+            font-size: 11px;
+            color: var(--text-secondary);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+    </style>
+</head>
+<body>
+
+    <header class="container reveal">
+        <div class="logo">Navraj Giri</div>
+        <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#recipes">Recipes</a></li>
+            <li><a href="#philosophy">Philosophy</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero">
+        <div class="container">
+            <div class="hero-grid">
+                <div class="hero-content reveal">
+                    <div class="tagline">Modern cuisine. Rooted in simplicity.</div>
+                    <h1>Navraj Giri</h1>
+                    <p class="hero-intro">Exploring the intersection of tradition and avant-garde techniques. A personal journey through the lens of seasonal ingredients and intentional plating.</p>
+                    <a href="#recipes" class="btn">View Recipes</a>
+                </div>
+                <div class="hero-image reveal" style="transition-delay: 0.2s;">
+                    <div class="img-container">
+                        <img src="https://picsum.photos/seed/chef-navraj/1200/800" alt="Navraj Giri" referrerPolicy="no-referrer">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-content reveal">
+                    <h2>Perspective</h2>
+                    <div class="about-text">
+                        <p>Cooking is an act of clarity. For Navraj Giri, the kitchen is where raw tradition meets modern refinement. His philosophy is simple: source with obsession, prepare with respect, and serve with soul.</p>
+                        <p style="margin-top: 24px;">From the Himalayan foothills to world-class kitchens, his journey is written in the flavors of the seasons. Every dish is a dialogue between land and plate—exploring the intersection of tradition and avant-garde techniques.</p>
+                    </div>
+                </div>
+                <div class="about-image reveal" style="transition-delay: 0.2s;">
+                    <div class="img-container">
+                        <img src="https://picsum.photos/seed/chef-cooking/1200/1600" alt="Chef at work" referrerPolicy="no-referrer">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Signature Style -->
+    <section id="style">
+        <div class="container">
+            <div class="style-grid">
+                <div class="style-block reveal">
+                    <div class="accent-line"></div>
+                    <h3>Seasonal Cooking</h3>
+                    <p>Working exclusively with the rhythms of nature. Aligning the menu with the natural rhythm of the year.</p>
+                </div>
+                <div class="style-block reveal" style="transition-delay: 0.1s;">
+                    <div class="accent-line"></div>
+                    <h3>Minimal Plating</h3>
+                    <p>Visual clarity that highlights raw beauty. Beautiful presentation through restraint and balance.</p>
+                </div>
+                <div class="style-block reveal" style="transition-delay: 0.2s;">
+                    <div class="accent-line"></div>
+                    <h3>Ingredient-First</h3>
+                    <p>The product is the hero; the chef is the guide. We celebrate the origin and integrity of every component.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Feature Image -->
+    <section class="full-width-feature">
+        <div class="img-container">
+            <img src="https://picsum.photos/seed/gourmet-plating/1920/1080" alt="Gourmet Plating" referrerPolicy="no-referrer">
+        </div>
+        <div class="feature-caption reveal">A study in texture and contrast.</div>
+    </section>
+
+    <!-- Selected Recipes -->
+    <section id="recipes">
+        <div class="container">
+            <h2 class="reveal" style="text-align: center; margin-bottom: 80px;">Selected Recipes</h2>
+            <div class="recipe-grid">
+                <!-- Recipe 1 -->
+                <a href="#" class="recipe-card reveal">
+                    <div class="img-container">
+                        <img src="https://picsum.photos/seed/recipe1/800/600" alt="Scallops" referrerPolicy="no-referrer">
+                    </div>
+                    <div class="recipe-info">
+                        <div class="recipe-name">Pan-Seared Scallops</div>
+                        <div class="recipe-desc">With cauliflower silk and burnt butter emulsion.</div>
+                        <div class="recipe-meta">Prep: 25 Mins</div>
+                    </div>
+                </a>
+                <!-- Recipe 2 -->
+                <a href="#" class="recipe-card reveal" style="transition-delay: 0.1s;">
+                    <div class="img-container">
+                        <img src="https://picsum.photos/seed/recipe2/800/600" alt="Truffle Pasta" referrerPolicy="no-referrer">
+                    </div>
+                    <div class="recipe-info">
+                        <div class="recipe-name">Black Truffle Tagliolini</div>
+                        <div class="recipe-desc">Hand-rolled pasta with aged parmesan.</div>
+                        <div class="recipe-meta">Prep: 45 Mins</div>
+                    </div>
+                </a>
+                <!-- Recipe 3 -->
+                <a href="#" class="recipe-card reveal" style="transition-delay: 0.2s;">
+                    <div class="img-container">
+                        <img src="https://picsum.photos/seed/recipe3/800/600" alt="Sea Bass" referrerPolicy="no-referrer">
+                    </div>
+                    <div class="recipe-info">
+                        <div class="recipe-name">Wild Sea Bass</div>
+                        <div class="recipe-desc">Wrapped in leek scales with citrus broth.</div>
+                        <div class="recipe-meta">Prep: 40 Mins</div>
+                    </div>
+                </a>
+                <!-- Recipe 4 -->
+                <a href="#" class="recipe-card reveal">
+                    <div class="img-container">
+                        <img src="https://picsum.photos/seed/recipe4/800/600" alt="Duck Breast" referrerPolicy="no-referrer">
+                    </div>
+                    <div class="recipe-info">
+                        <div class="recipe-name">Aged Duck Breast</div>
+                        <div class="recipe-desc">Honey-glazed with fermented cherry.</div>
+                        <div class="recipe-meta">Prep: 60 Mins</div>
+                    </div>
+                </a>
+                <!-- Recipe 5 -->
+                <a href="#" class="recipe-card reveal" style="transition-delay: 0.1s;">
+                    <div class="img-container">
+                        <img src="https://picsum.photos/seed/recipe5/800/600" alt="Wild Berry Tart" referrerPolicy="no-referrer">
+                    </div>
+                    <div class="recipe-info">
+                        <div class="recipe-name">Wild Berry Tart</div>
+                        <div class="recipe-desc">Elderflower cream and shortcrust pastry.</div>
+                        <div class="recipe-meta">Prep: 30 Mins</div>
+                    </div>
+                </a>
+                <!-- Recipe 6 -->
+                <a href="#" class="recipe-card reveal" style="transition-delay: 0.2s;">
+                    <div class="img-container">
+                        <img src="https://picsum.photos/seed/recipe6/800/600" alt="Mushroom Risotto" referrerPolicy="no-referrer">
+                    </div>
+                    <div class="recipe-info">
+                        <div class="recipe-name">Forest Mushroom Risotto</div>
+                        <div class="recipe-desc">Carnaroli rice with foraged fungi.</div>
+                        <div class="recipe-meta">Prep: 35 Mins</div>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Recipe Module -->
+    <section id="featured-recipe">
+        <div class="container">
+            <div class="featured-recipe-box reveal">
+                <div class="featured-image">
+                    <div class="img-container" style="height: 100%;">
+                        <img src="https://picsum.photos/seed/featured-recipe/1200/1200" alt="Roasted Carrots" style="height: 100%; object-fit: cover;" referrerPolicy="no-referrer">
+                    </div>
+                </div>
+                <div class="featured-text">
+                    <span class="hero-tagline">Signature Dish</span>
+                    <h2>Roasted Heritage Carrots</h2>
+                    <p class="featured-intro">A study in sweetness and spice. Spiced maple glaze for a caramelized finish.</p>
+                    
+                    <h3>Ingredients</h3>
+                    <ul class="ingredients-list">
+                        <li>800g Heirloom carrots</li>
+                        <li>50ml Maple syrup (Grade A)</li>
+                        <li>2g Fresh thyme leaves</li>
+                        <li>Sea salt & Tellicherry pepper</li>
+                    </ul>
+
+                    <h3>The Process</h3>
+                    <div class="steps-list">
+                        <div class="step-item">
+                            <div class="step-content">
+                                <p>Toss heritage carrots in olive oil, sea salt, and fresh thyme.</p>
+                            </div>
+                        </div>
+                        <div class="step-item">
+                            <div class="step-content">
+                                <p>Roast at 200°C for 25 minutes until tender-crisp.</p>
+                            </div>
+                        </div>
+                        <div class="step-item">
+                            <div class="step-content">
+                                <p>Glaze with spiced maple syrup and return to heat for 5 minutes.</p>
+                            </div>
+                        </div>
+                        <div class="step-item">
+                            <div class="step-content">
+                                <p>Serve immediately with a touch of cold-pressed oil.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Philosophy -->
+    <div id="philosophy" class="philosophy-bar">
+        <div class="container reveal">
+            <blockquote>“Good food doesn’t need complexity. It needs clarity.”</blockquote>
+        </div>
+    </div>
+
+    <!-- Contact -->
+    <section id="contact">
+        <div class="container">
+            <div class="contact reveal">
+                <h2>Get in touch</h2>
+                <div class="contact-links">
+                    <a href="mailto:hello@navrajgiri.com" class="contact-link">hello@navrajgiri.com</a>
+                    <a href="#" class="contact-link">@navraj.giri</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-name">NAVRAJ GIRI</div>
+            <div class="copyright">&copy; 2026 Crafted with Intention</div>
+        </div>
+    </footer>
+
+    <script>
+        // Reveal on Scroll
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                }
+            });
+        }, {
+            threshold: 0.1
+        });
+
+        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+    </script>
+</body>
+</html>
