@@ -1,722 +1,374 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Navraj Giri | Personal Brand</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
-    <style>
-        :root {
-            --bg: #FAFAF7;
-            --text: #1C1C1C;
-            --text-secondary: #6B6B6B;
-            --accent: #BFA27A;
-            --divider: #E8E5DF;
-            --max-width: 1100px;
-            --section-padding-mobile: 60px;
-            --section-padding-desktop: 100px;
-            --font-serif: 'Georgia', serif;
-            --font-sans: 'Helvetica Neue', Helvetica, Arial, sans-serif;
-        }
-
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        html {
-            scroll-behavior: smooth;
-        }
-
-        body {
-            background-color: var(--bg);
-            color: var(--text);
-            font-family: var(--font-sans);
-            font-size: 15px;
-            line-height: 1.6;
-            -webkit-font-smoothing: antialiased;
-            overflow-x: hidden;
-        }
-
-        h1, h2, h3, .logo, .tagline {
-            font-family: var(--font-serif);
-            font-weight: 400;
-            line-height: 1.1;
-        }
-
-        h1 { font-size: 34px; margin-bottom: 24px; }
-        h2 { font-size: 26px; margin-bottom: 30px; }
-        h3 { font-size: 20px; margin-bottom: 16px; }
-
-        @media (min-width: 768px) {
-            h1 { font-size: 60px; }
-            h2 { font-size: 40px; }
-            body { font-size: 16px; }
-        }
-
-        .container {
-            width: 100%;
-            max-width: var(--max-width);
-            margin: 0 auto;
-            padding: 0 40px;
-        }
-
-        /* Header Styling */
-        header.container {
-            padding: 24px 40px;
-            display: flex;
-            flex-direction: column;
-            gap: 12px;
-            align-items: center;
-        }
-
-        .logo {
-            font-size: 20px;
-            letter-spacing: 1px;
-            text-transform: uppercase;
-        }
-
-        .nav-links {
-            display: flex;
-            flex-wrap: wrap;
-            justify-content: center;
-            gap: 16px;
-            list-style: none;
-        }
-
-        .nav-links li a {
-            font-size: 11px;
-            text-transform: uppercase;
-            letter-spacing: 2px;
-            color: var(--text-secondary);
-            text-decoration: none;
-            transition: color 0.3s ease;
-        }
-
-        .nav-links li a:hover {
-            color: var(--text);
-        }
-
-        @media (min-width: 768px) {
-            header.container {
-                flex-direction: row;
-                justify-content: space-between;
-            }
-        }
-
-        section {
-            padding: var(--section-padding-mobile) 0;
-        }
-
-        @media (min-width: 1024px) {
-            section {
-                padding: var(--section-padding-desktop) 0;
-            }
-        }
-
-        img {
-            width: 100%;
-            height: auto;
-            display: block;
-            transition: transform 0.8s cubic-bezier(0.165, 0.84, 0.44, 1);
-        }
-
-        .img-container {
-            overflow: hidden;
-            background-color: var(--divider);
-            border-radius: 2px;
-        }
-
-        .img-container:hover img {
-            transform: scale(1.05);
-        }
-
-        .btn {
-            display: inline-block;
-            padding: 16px 32px;
-            border: 1px solid var(--text);
-            color: var(--text);
-            text-decoration: none;
-            font-size: 13px;
-            text-transform: uppercase;
-            letter-spacing: 2px;
-            transition: all 0.3s ease;
-            margin-top: 20px;
-        }
-
-        .btn:hover {
-            background-color: var(--text);
-            color: var(--bg);
-        }
-
-        /* Animation Classes */
-        .reveal {
-            opacity: 0;
-            transform: translateY(30px);
-            transition: opacity 1.2s ease, transform 1.2s cubic-bezier(0.165, 0.84, 0.44, 1);
-        }
-
-        .reveal.active {
-            opacity: 1;
-            transform: translateY(0);
-        }
-
-        /* Hero */
-        #hero {
-            padding-top: 40px;
-        }
-
-        .hero-grid {
-            display: grid;
-            grid-template-columns: 1fr;
-            gap: 60px;
-            align-items: center;
-        }
-
-        .hero-content {
-            padding-right: 0;
-        }
-
-        .tagline {
-            font-size: 18px;
-            color: var(--accent);
-            margin-bottom: 16px;
-            font-style: italic;
-        }
-
-        .hero-intro {
-            color: var(--text-secondary);
-            font-size: 15px;
-            line-height: 1.6;
-            max-width: 400px;
-            margin-bottom: 32px;
-        }
-
-        @media (min-width: 1024px) {
-            .hero-grid {
-                grid-template-columns: 1fr 1.2fr;
-            }
-            .hero-content {
-                padding-right: 20px;
-            }
-        }
-
-        /* About */
-        .about-grid {
-            display: grid;
-            grid-template-columns: 1fr;
-            gap: 60px;
-            align-items: center;
-        }
-
-        .about-text {
-            color: var(--text-secondary);
-            line-height: 1.8;
-            font-size: 15px;
-        }
-
-        @media (min-width: 1024px) {
-            .about-grid {
-                grid-template-columns: 1.2fr 1fr;
-            }
-        }
-
-        /* Signature Style */
-        .style-grid {
-            display: grid;
-            grid-template-columns: 1fr;
-            gap: 60px;
-            border-top: 1px solid var(--divider);
-            padding-top: 60px;
-        }
-
-        .style-block {
-            text-align: center;
-        }
-
-        .accent-line {
-            width: 40px;
-            height: 1px;
-            background: var(--accent);
-            margin: 10px auto 20px;
-        }
-
-        .style-block h3 {
-            font-size: 18px;
-            margin-bottom: 8px;
-        }
-
-        .style-block p {
-            color: var(--text-secondary);
-            font-size: 13px;
-            line-height: 1.4;
-        }
-
-        @media (min-width: 1024px) {
-            .style-grid {
-                grid-template-columns: repeat(3, 1fr);
-            }
-        }
-
-        /* Feature Image */
-        .full-width-feature {
-            padding: 0;
-            position: relative;
-        }
-
-        .feature-caption {
-            position: absolute;
-            bottom: 40px;
-            right: 40px;
-            color: #FFF;
-            font-family: var(--font-serif);
-            font-style: italic;
-            font-size: 15px;
-            background: rgba(28, 28, 28, 0.4);
-            padding: 12px 24px;
-            backdrop-filter: blur(10px);
-        }
-
-        /* Recipes */
-        .recipe-grid {
-            display: grid;
-            grid-template-columns: 1fr;
-            gap: 40px;
-        }
-
-        .recipe-card {
-            display: flex;
-            flex-direction: column;
-            text-decoration: none;
-            color: inherit;
-        }
-
-        .recipe-info {
-            padding: 24px 0;
-        }
-
-        .recipe-name {
-            font-family: var(--font-serif);
-            font-size: 19px;
-            margin-bottom: 8px;
-        }
-
-        .recipe-desc {
-            color: var(--text-secondary);
-            font-size: 14px;
-            margin-bottom: 14px;
-            line-height: 1.4;
-        }
-
-        .recipe-meta {
-            font-size: 11px;
-            text-transform: uppercase;
-            letter-spacing: 1.5px;
-            color: var(--accent);
-            font-weight: 500;
-        }
-
-        @media (min-width: 640px) {
-            .recipe-grid {
-                grid-template-columns: repeat(2, 1fr);
-            }
-        }
-
-        @media (min-width: 1024px) {
-            .recipe-grid {
-                grid-template-columns: repeat(3, 1fr);
-            }
-        }
-
-        /* Featured Recipe */
-        .featured-recipe-box {
-            background-color: #FFF;
-            border: 1px solid var(--divider);
-            display: grid;
-            grid-template-columns: 1fr;
-        }
-
-        .featured-text {
-            padding: 40px;
-        }
-
-        .ingredients-list {
-            list-style: none;
-            margin-bottom: 40px;
-        }
-
-        .ingredients-list li {
-            padding: 12px 0;
-            border-bottom: 1px solid var(--divider);
-            font-size: 14px;
-            color: var(--text-secondary);
-        }
-
-        .steps-list {
-            counter-reset: steps;
-        }
-
-        .step-item {
-            display: flex;
-            gap: 24px;
-            margin-bottom: 32px;
-        }
-
-        .step-item::before {
-            counter-increment: steps;
-            content: counter(steps, decimal-leading-zero);
-            font-family: var(--font-serif);
-            color: var(--accent);
-            font-size: 20px;
-        }
-
-        .step-content p {
-            font-size: 14px;
-            color: var(--text-secondary);
-            line-height: 1.7;
-        }
-
-        @media (min-width: 1024px) {
-            .featured-recipe-box {
-                grid-template-columns: 1fr 1fr;
-            }
-            .featured-text {
-                padding: 60px;
-            }
-        }
-
-        /* Philosophy */
-        .philosophy-bar {
-            background-color: var(--text);
-            color: var(--bg);
-            padding: 80px 20px;
-            text-align: center;
-        }
-
-        .philosophy-bar blockquote {
-            font-family: var(--font-serif);
-            font-style: italic;
-            font-size: 24px;
-            letter-spacing: 0.5px;
-            max-width: 700px;
-            margin: 0 auto;
-            line-height: 1.5;
-        }
-
-        @media (min-width: 768px) {
-            .philosophy-bar blockquote {
-                font-size: 32px;
-            }
-        }
-
-        /* Contact */
-        .contact {
-            text-align: center;
-        }
-
-        .contact-links {
-            display: flex;
-            flex-direction: column;
-            gap: 30px;
-            margin-top: 50px;
-        }
-
-        .contact-link {
-            text-decoration: none;
-            color: var(--text);
-            font-size: 20px;
-            font-family: var(--font-serif);
-            transition: color 0.3s ease;
-            font-style: italic;
-        }
-
-        .contact-link:hover {
-            color: var(--accent);
-        }
-
-        @media (min-width: 768px) {
-            .contact-links {
-                flex-direction: row;
-                justify-content: center;
-                gap: 80px;
-            }
-        }
-
-        /* Footer */
-        footer {
-            padding: 80px 0;
-            border-top: 1px solid var(--divider);
-            text-align: center;
-        }
-
-        .footer-name {
-            font-family: var(--font-serif);
-            font-size: 20px;
-            letter-spacing: 2px;
-            text-transform: uppercase;
-            margin-bottom: 12px;
-        }
-
-        .copyright {
-            font-size: 11px;
-            color: var(--text-secondary);
-            text-transform: uppercase;
-            letter-spacing: 2px;
-        }
-
-    </style>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Muskim Bouncer Service — Professional Security & Bouncers in India</title>
+<meta name="description" content="Muskim Bouncer Service offers trained bouncers, VIP protection, event security, personal bodyguards and 24/7 corporate security across India." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" />
+<style>
+  :root{--navy:#0b1f3a;--navy-2:#102a52;--gold:#d4a017;--gold-2:#f1c542;--red:#d92027;--bg:#fff;--soft:#f5f7fb;--text:#1a2238;--muted:#5b6478;--border:#e6eaf2;--shadow:0 10px 30px rgba(11,31,58,.08);--shadow-lg:0 20px 50px rgba(11,31,58,.15);--radius:16px}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:'Poppins',system-ui,sans-serif;color:var(--text);background:var(--bg);line-height:1.6;overflow-x:hidden}
+  img{max-width:100%;display:block}
+  a{color:inherit;text-decoration:none}
+  .container{width:min(1200px,92%);margin:0 auto}
+  section{padding:90px 0;position:relative}
+  .section-head{text-align:center;max-width:720px;margin:0 auto 50px}
+  .section-head .tag{display:inline-block;color:var(--gold);font-weight:600;letter-spacing:3px;text-transform:uppercase;font-size:13px;margin-bottom:10px}
+  .section-head h2{font-size:clamp(28px,4vw,42px);font-weight:700;color:var(--navy);line-height:1.2;margin-bottom:14px}
+  .section-head p{color:var(--muted)}
+  .nav{position:fixed;top:0;left:0;right:0;z-index:50;background:rgba(255,255,255,.85);backdrop-filter:blur(14px);border-bottom:1px solid transparent;transition:.3s}
+  .nav.scrolled{box-shadow:var(--shadow);border-bottom-color:var(--border);background:rgba(255,255,255,.95)}
+  .nav-inner{display:flex;align-items:center;justify-content:space-between;padding:16px 0}
+  .logo{display:flex;align-items:center;gap:10px;font-weight:700;color:var(--navy);font-size:18px}
+  .logo i{color:var(--gold);font-size:24px}
+  .logo span b{color:var(--red)}
+  .nav-links{display:flex;gap:34px;align-items:center}
+  .nav-links a{font-weight:500;font-size:15px;position:relative}
+  .nav-links a::after{content:"";position:absolute;left:0;bottom:-6px;height:2px;width:0;background:var(--gold);transition:.3s}
+  .nav-links a:hover::after{width:100%}
+  .nav-cta{background:var(--navy);color:#fff;padding:10px 20px;border-radius:999px;font-size:14px;transition:.3s}
+  .nav-cta:hover{background:var(--gold);color:var(--navy)}
+  .burger{display:none;background:none;border:none;font-size:24px;color:var(--navy);cursor:pointer}
+  .hero{min-height:100vh;display:flex;align-items:center;color:#fff;padding-top:90px;position:relative;overflow:hidden;background:linear-gradient(120deg,rgba(11,31,58,.92),rgba(11,31,58,.7) 55%,rgba(11,31,58,.4)),url('https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=1920&q=80') center/cover}
+  .hero::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 80% 20%,rgba(212,160,23,.25),transparent 50%)}
+  .hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:50px;align-items:center;position:relative;z-index:2}
+  .hero .tag{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2);padding:8px 16px;border-radius:999px;font-size:13px;font-weight:500;margin-bottom:22px}
+  .hero .tag i{color:var(--gold-2)}
+  .hero h1{font-size:clamp(34px,5vw,58px);font-weight:800;line-height:1.1;letter-spacing:-.5px;margin-bottom:20px}
+  .hero h1 em{font-style:normal;color:var(--gold-2)}
+  .hero p.lead{font-size:17px;opacity:.9;max-width:560px;margin-bottom:34px}
+  .cta-row{display:flex;gap:14px;flex-wrap:wrap}
+  .btn{display:inline-flex;align-items:center;gap:10px;padding:15px 28px;border-radius:999px;font-weight:600;font-size:15px;cursor:pointer;border:none;transition:.3s}
+  .btn-primary{background:var(--gold);color:var(--navy)}
+  .btn-primary:hover{background:var(--gold-2);transform:translateY(-3px);box-shadow:0 12px 30px rgba(212,160,23,.4)}
+  .btn-outline{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.5)}
+  .btn-outline:hover{background:#fff;color:var(--navy);border-color:#fff}
+  .hero-stats{display:flex;gap:30px;margin-top:50px;flex-wrap:wrap}
+  .hero-stat h3{font-size:30px;font-weight:700;color:var(--gold-2)}
+  .hero-stat p{font-size:13px;opacity:.8;text-transform:uppercase;letter-spacing:1.5px}
+  .hero-card{background:rgba(255,255,255,.08);backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.18);border-radius:24px;padding:30px}
+  .hero-card h4{font-size:20px;margin-bottom:18px;font-weight:600}
+  .hero-feature{display:flex;gap:14px;align-items:flex-start;padding:14px 0;border-bottom:1px solid rgba(255,255,255,.12)}
+  .hero-feature:last-child{border-bottom:none}
+  .hero-feature i{width:42px;height:42px;border-radius:12px;background:rgba(212,160,23,.2);display:grid;place-items:center;color:var(--gold-2);flex-shrink:0}
+  .hero-feature b{display:block;font-weight:600;margin-bottom:2px}
+  .hero-feature span{font-size:13px;opacity:.8}
+  .about{background:var(--soft)}
+  .about-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:60px;align-items:center}
+  .about-img{position:relative;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-lg)}
+  .about-img img{width:100%;height:480px;object-fit:cover}
+  .about-img .badge{position:absolute;bottom:20px;left:20px;background:#fff;padding:18px 22px;border-radius:14px;display:flex;gap:14px;align-items:center;box-shadow:var(--shadow)}
+  .about-img .badge i{font-size:32px;color:var(--gold)}
+  .about-img .badge b{display:block;color:var(--navy);font-size:22px}
+  .about-img .badge span{font-size:12px;color:var(--muted)}
+  .about-text .tag{color:var(--gold);font-weight:600;letter-spacing:3px;text-transform:uppercase;font-size:13px}
+  .about-text h2{font-size:clamp(28px,4vw,40px);color:var(--navy);font-weight:700;margin:10px 0 18px;line-height:1.2}
+  .about-text p{color:var(--muted);margin-bottom:18px}
+  .about-points{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:20px}
+  .about-point{display:flex;gap:12px;align-items:flex-start}
+  .about-point i{width:38px;height:38px;border-radius:10px;background:rgba(212,160,23,.15);color:var(--gold);display:grid;place-items:center;flex-shrink:0}
+  .about-point b{display:block;color:var(--navy);font-weight:600;font-size:15px}
+  .about-point span{font-size:13px;color:var(--muted)}
+  .services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+  .service{background:#fff;border:1px solid var(--border);border-radius:var(--radius);padding:34px 28px;transition:.4s;position:relative;overflow:hidden}
+  .service::before{content:"";position:absolute;top:0;left:0;width:100%;height:4px;background:linear-gradient(90deg,var(--gold),var(--red));transform:scaleX(0);transform-origin:left;transition:.4s}
+  .service:hover{transform:translateY(-10px);box-shadow:var(--shadow-lg);border-color:transparent}
+  .service:hover::before{transform:scaleX(1)}
+  .service .icon{width:62px;height:62px;border-radius:16px;background:linear-gradient(135deg,var(--navy),var(--navy-2));color:var(--gold-2);display:grid;place-items:center;font-size:26px;margin-bottom:20px;transition:.4s}
+  .service:hover .icon{background:linear-gradient(135deg,var(--gold),var(--gold-2));color:var(--navy)}
+  .service h3{font-size:20px;color:var(--navy);font-weight:600;margin-bottom:10px}
+  .service p{color:var(--muted);font-size:14.5px;margin-bottom:16px}
+  .service a{color:var(--navy);font-weight:600;font-size:14px;display:inline-flex;gap:6px;align-items:center;transition:.3s}
+  .service a:hover{color:var(--gold);gap:12px}
+  .why{background:linear-gradient(180deg,#fff,var(--soft))}
+  .why-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:20px}
+  .why-card{background:#fff;border-radius:var(--radius);padding:30px 22px;text-align:center;border:1px solid var(--border);transition:.3s}
+  .why-card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:var(--gold)}
+  .why-card i{width:64px;height:64px;border-radius:50%;background:linear-gradient(135deg,rgba(212,160,23,.15),rgba(217,32,39,.1));color:var(--gold);display:grid;place-items:center;font-size:26px;margin:0 auto 16px}
+  .why-card h4{color:var(--navy);font-size:16px;font-weight:600;margin-bottom:6px}
+  .why-card p{font-size:13px;color:var(--muted)}
+  .gallery-grid{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:220px;gap:16px}
+  .g-item{position:relative;overflow:hidden;border-radius:var(--radius);box-shadow:var(--shadow);cursor:pointer}
+  .g-item img{width:100%;height:100%;object-fit:cover;transition:.6s}
+  .g-item::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 50%,rgba(11,31,58,.85));opacity:0;transition:.4s}
+  .g-item .label{position:absolute;left:18px;bottom:18px;color:#fff;font-weight:600;transform:translateY(20px);opacity:0;transition:.4s;z-index:2}
+  .g-item:hover img{transform:scale(1.1)}
+  .g-item:hover::after{opacity:1}
+  .g-item:hover .label{transform:translateY(0);opacity:1}
+  .g-item.tall{grid-row:span 2}
+  .g-item.wide{grid-column:span 2}
+  .testimonials{background:var(--soft)}
+  .t-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+  .t-card{background:#fff;padding:32px;border-radius:var(--radius);position:relative;box-shadow:var(--shadow);transition:.3s}
+  .t-card:hover{transform:translateY(-6px)}
+  .t-card .quote{position:absolute;top:20px;right:24px;font-size:50px;color:var(--gold);opacity:.25;font-family:serif;line-height:1}
+  .t-card .stars{color:var(--gold);margin-bottom:14px}
+  .t-card p{color:var(--muted);font-size:15px;font-style:italic;margin-bottom:22px}
+  .t-author{display:flex;gap:14px;align-items:center}
+  .t-author .avatar{width:50px;height:50px;border-radius:50%;background:linear-gradient(135deg,var(--navy),var(--gold));color:#fff;display:grid;place-items:center;font-weight:700}
+  .t-author b{display:block;color:var(--navy);font-size:15px}
+  .t-author span{font-size:13px;color:var(--muted)}
+  .contact-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:50px;align-items:stretch}
+  .contact-info{background:linear-gradient(160deg,var(--navy),var(--navy-2));color:#fff;border-radius:var(--radius);padding:40px;position:relative;overflow:hidden}
+  .contact-info::before{content:"";position:absolute;right:-60px;top:-60px;width:220px;height:220px;border-radius:50%;background:radial-gradient(circle,rgba(212,160,23,.3),transparent 70%)}
+  .contact-info h3{font-size:24px;font-weight:700;margin-bottom:10px;position:relative}
+  .contact-info > p{opacity:.85;margin-bottom:30px;font-size:14.5px;position:relative}
+  .info-row{display:flex;gap:16px;align-items:flex-start;padding:16px 0;border-bottom:1px solid rgba(255,255,255,.12);position:relative}
+  .info-row:last-of-type{border-bottom:none}
+  .info-row i{width:44px;height:44px;border-radius:12px;background:rgba(212,160,23,.18);color:var(--gold-2);display:grid;place-items:center;flex-shrink:0}
+  .info-row b{display:block;font-weight:500;font-size:13px;opacity:.7;margin-bottom:2px}
+  .info-row span{font-size:15px;font-weight:500}
+  .whatsapp-btn{display:inline-flex;align-items:center;gap:10px;background:#25d366;color:#fff;padding:14px 24px;border-radius:999px;font-weight:600;margin-top:24px;transition:.3s;position:relative}
+  .whatsapp-btn:hover{transform:translateY(-3px);box-shadow:0 10px 25px rgba(37,211,102,.4)}
+  .contact-form{background:#fff;border-radius:var(--radius);padding:40px;border:1px solid var(--border);box-shadow:var(--shadow)}
+  .contact-form h3{color:var(--navy);font-size:24px;font-weight:700;margin-bottom:8px}
+  .contact-form > p{color:var(--muted);margin-bottom:25px;font-size:14.5px}
+  .field{margin-bottom:18px}
+  .field label{display:block;font-size:13px;font-weight:600;color:var(--navy);margin-bottom:6px}
+  .field input,.field textarea{width:100%;padding:14px 16px;border:1.5px solid var(--border);border-radius:12px;font-family:inherit;font-size:15px;transition:.3s;background:var(--soft)}
+  .field input:focus,.field textarea:focus{outline:none;border-color:var(--gold);background:#fff}
+  .field textarea{resize:vertical;min-height:120px}
+  .submit{width:100%;background:var(--navy);color:#fff;padding:15px;border-radius:12px;font-weight:600;font-size:15px;border:none;cursor:pointer;transition:.3s}
+  .submit:hover{background:var(--gold);color:var(--navy)}
+  footer{background:#06152d;color:#cbd2e0;padding:70px 0 0}
+  .f-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:40px;padding-bottom:50px}
+  .f-col h4{color:#fff;font-size:16px;font-weight:600;margin-bottom:20px;position:relative;padding-bottom:10px}
+  .f-col h4::after{content:"";position:absolute;left:0;bottom:0;width:32px;height:2px;background:var(--gold)}
+  .f-col p,.f-col li{font-size:14px;color:#9aa3b6;margin-bottom:10px}
+  .f-col ul{list-style:none}
+  .f-col a{transition:.3s;display:inline-block}
+  .f-col a:hover{color:var(--gold);transform:translateX(4px)}
+  .f-brand{display:flex;align-items:center;gap:10px;color:#fff;font-weight:700;font-size:18px;margin-bottom:14px}
+  .f-brand i{color:var(--gold)}
+  .socials{display:flex;gap:10px;margin-top:16px}
+  .socials a{width:38px;height:38px;border-radius:10px;background:rgba(255,255,255,.06);display:grid;place-items:center;color:#cbd2e0;transition:.3s}
+  .socials a:hover{background:var(--gold);color:var(--navy);transform:translateY(-3px)}
+  .f-bottom{border-top:1px solid rgba(255,255,255,.08);padding:20px 0;text-align:center;font-size:13px;color:#7a8295}
+  .f-bottom b{color:var(--gold)}
+  .reveal{opacity:0;transform:translateY(30px);transition:.8s cubic-bezier(.2,.7,.3,1)}
+  .reveal.in{opacity:1;transform:translateY(0)}
+  .float-actions{position:fixed;right:20px;bottom:20px;z-index:60;display:flex;flex-direction:column;gap:12px}
+  .float-btn{width:58px;height:58px;border-radius:50%;display:grid;place-items:center;color:#fff;font-size:24px;box-shadow:0 10px 25px rgba(0,0,0,.25);transition:.3s;position:relative}
+  .float-btn:hover{transform:translateY(-4px) scale(1.05)}
+  .float-btn.wa{background:#25d366}
+  .float-btn.call{background:var(--red)}
+  .float-btn::before{content:"";position:absolute;inset:0;border-radius:50%;background:inherit;opacity:.5;animation:pulseRing 2s infinite;z-index:-1}
+  @keyframes pulseRing{0%{transform:scale(1);opacity:.5}100%{transform:scale(1.6);opacity:0}}
+  .float-btn .tip{position:absolute;right:70px;top:50%;transform:translateY(-50%);background:var(--navy);color:#fff;padding:6px 12px;border-radius:8px;font-size:13px;font-weight:500;white-space:nowrap;opacity:0;pointer-events:none;transition:.3s}
+  .float-btn:hover .tip{opacity:1;right:74px}
+  @media (max-width:680px){.float-btn{width:52px;height:52px;font-size:22px}.float-btn .tip{display:none}}
+  @media (max-width:992px){
+    .hero-grid,.about-grid,.contact-grid{grid-template-columns:1fr;gap:40px}
+    .services-grid,.t-grid{grid-template-columns:repeat(2,1fr)}
+    .why-grid{grid-template-columns:repeat(3,1fr)}
+    .gallery-grid{grid-template-columns:repeat(3,1fr)}
+    .f-grid{grid-template-columns:1fr 1fr;gap:30px}
+    .about-img img{height:380px}
+  }
+  @media (max-width:680px){
+    section{padding:70px 0}
+    .nav-links{position:fixed;top:70px;left:0;right:0;background:#fff;flex-direction:column;padding:24px;gap:18px;transform:translateY(-150%);transition:.4s;box-shadow:var(--shadow);border-top:1px solid var(--border)}
+    .nav-links.open{transform:translateY(0)}
+    .burger{display:block}
+    .nav-cta{display:none}
+    .services-grid,.t-grid,.why-grid,.gallery-grid{grid-template-columns:1fr}
+    .gallery-grid{grid-auto-rows:200px}
+    .g-item.tall,.g-item.wide{grid-row:auto;grid-column:auto}
+    .about-points{grid-template-columns:1fr}
+    .f-grid{grid-template-columns:1fr;gap:30px}
+    .hero-stats{gap:18px}
+    .hero-stat h3{font-size:24px}
+    .contact-info,.contact-form{padding:28px}
+    .cta-row .btn{flex:1;justify-content:center}
+  }
+</style>
 </head>
 <body>
 
-    <header class="container reveal">
-        <div class="logo">Navraj Giri</div>
-        <ul class="nav-links">
-            <li><a href="#about">About</a></li>
-            <li><a href="#recipes">Recipes</a></li>
-            <li><a href="#philosophy">Philosophy</a></li>
-            <li><a href="#contact">Contact</a></li>
-        </ul>
-    </header>
-
-    <!-- Hero Section -->
-    <section id="hero">
-        <div class="container">
-            <div class="hero-grid">
-                <div class="hero-content reveal">
-                    <div class="tagline">Modern cuisine. Rooted in simplicity.</div>
-                    <h1>Navraj Giri</h1>
-                    <p class="hero-intro">Exploring the intersection of tradition and avant-garde techniques. A personal journey through the lens of seasonal ingredients and intentional plating.</p>
-                    <a href="#recipes" class="btn">View Recipes</a>
-                </div>
-                <div class="hero-image reveal" style="transition-delay: 0.2s;">
-                    <div class="img-container">
-                        <img src="https://picsum.photos/seed/chef-navraj/1200/800" alt="Navraj Giri" referrerPolicy="no-referrer">
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- About Section -->
-    <section id="about">
-        <div class="container">
-            <div class="about-grid">
-                <div class="about-content reveal">
-                    <h2>Perspective</h2>
-                    <div class="about-text">
-                        <p>Cooking is an act of clarity. For Navraj Giri, the kitchen is where raw tradition meets modern refinement. His philosophy is simple: source with obsession, prepare with respect, and serve with soul.</p>
-                        <p style="margin-top: 24px;">From the Himalayan foothills to world-class kitchens, his journey is written in the flavors of the seasons. Every dish is a dialogue between land and plate—exploring the intersection of tradition and avant-garde techniques.</p>
-                    </div>
-                </div>
-                <div class="about-image reveal" style="transition-delay: 0.2s;">
-                    <div class="img-container">
-                        <img src="https://picsum.photos/seed/chef-cooking/1200/1600" alt="Chef at work" referrerPolicy="no-referrer">
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Signature Style -->
-    <section id="style">
-        <div class="container">
-            <div class="style-grid">
-                <div class="style-block reveal">
-                    <div class="accent-line"></div>
-                    <h3>Seasonal Cooking</h3>
-                    <p>Working exclusively with the rhythms of nature. Aligning the menu with the natural rhythm of the year.</p>
-                </div>
-                <div class="style-block reveal" style="transition-delay: 0.1s;">
-                    <div class="accent-line"></div>
-                    <h3>Minimal Plating</h3>
-                    <p>Visual clarity that highlights raw beauty. Beautiful presentation through restraint and balance.</p>
-                </div>
-                <div class="style-block reveal" style="transition-delay: 0.2s;">
-                    <div class="accent-line"></div>
-                    <h3>Ingredient-First</h3>
-                    <p>The product is the hero; the chef is the guide. We celebrate the origin and integrity of every component.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Feature Image -->
-    <section class="full-width-feature">
-        <div class="img-container">
-            <img src="https://picsum.photos/seed/gourmet-plating/1920/1080" alt="Gourmet Plating" referrerPolicy="no-referrer">
-        </div>
-        <div class="feature-caption reveal">A study in texture and contrast.</div>
-    </section>
-
-    <!-- Selected Recipes -->
-    <section id="recipes">
-        <div class="container">
-            <h2 class="reveal" style="text-align: center; margin-bottom: 80px;">Selected Recipes</h2>
-            <div class="recipe-grid">
-                <!-- Recipe 1 -->
-                <a href="#" class="recipe-card reveal">
-                    <div class="img-container">
-                        <img src="https://picsum.photos/seed/recipe1/800/600" alt="Scallops" referrerPolicy="no-referrer">
-                    </div>
-                    <div class="recipe-info">
-                        <div class="recipe-name">Pan-Seared Scallops</div>
-                        <div class="recipe-desc">With cauliflower silk and burnt butter emulsion.</div>
-                        <div class="recipe-meta">Prep: 25 Mins</div>
-                    </div>
-                </a>
-                <!-- Recipe 2 -->
-                <a href="#" class="recipe-card reveal" style="transition-delay: 0.1s;">
-                    <div class="img-container">
-                        <img src="https://picsum.photos/seed/recipe2/800/600" alt="Truffle Pasta" referrerPolicy="no-referrer">
-                    </div>
-                    <div class="recipe-info">
-                        <div class="recipe-name">Black Truffle Tagliolini</div>
-                        <div class="recipe-desc">Hand-rolled pasta with aged parmesan.</div>
-                        <div class="recipe-meta">Prep: 45 Mins</div>
-                    </div>
-                </a>
-                <!-- Recipe 3 -->
-                <a href="#" class="recipe-card reveal" style="transition-delay: 0.2s;">
-                    <div class="img-container">
-                        <img src="https://picsum.photos/seed/recipe3/800/600" alt="Sea Bass" referrerPolicy="no-referrer">
-                    </div>
-                    <div class="recipe-info">
-                        <div class="recipe-name">Wild Sea Bass</div>
-                        <div class="recipe-desc">Wrapped in leek scales with citrus broth.</div>
-                        <div class="recipe-meta">Prep: 40 Mins</div>
-                    </div>
-                </a>
-                <!-- Recipe 4 -->
-                <a href="#" class="recipe-card reveal">
-                    <div class="img-container">
-                        <img src="https://picsum.photos/seed/recipe4/800/600" alt="Duck Breast" referrerPolicy="no-referrer">
-                    </div>
-                    <div class="recipe-info">
-                        <div class="recipe-name">Aged Duck Breast</div>
-                        <div class="recipe-desc">Honey-glazed with fermented cherry.</div>
-                        <div class="recipe-meta">Prep: 60 Mins</div>
-                    </div>
-                </a>
-                <!-- Recipe 5 -->
-                <a href="#" class="recipe-card reveal" style="transition-delay: 0.1s;">
-                    <div class="img-container">
-                        <img src="https://picsum.photos/seed/recipe5/800/600" alt="Wild Berry Tart" referrerPolicy="no-referrer">
-                    </div>
-                    <div class="recipe-info">
-                        <div class="recipe-name">Wild Berry Tart</div>
-                        <div class="recipe-desc">Elderflower cream and shortcrust pastry.</div>
-                        <div class="recipe-meta">Prep: 30 Mins</div>
-                    </div>
-                </a>
-                <!-- Recipe 6 -->
-                <a href="#" class="recipe-card reveal" style="transition-delay: 0.2s;">
-                    <div class="img-container">
-                        <img src="https://picsum.photos/seed/recipe6/800/600" alt="Mushroom Risotto" referrerPolicy="no-referrer">
-                    </div>
-                    <div class="recipe-info">
-                        <div class="recipe-name">Forest Mushroom Risotto</div>
-                        <div class="recipe-desc">Carnaroli rice with foraged fungi.</div>
-                        <div class="recipe-meta">Prep: 35 Mins</div>
-                    </div>
-                </a>
-            </div>
-        </div>
-    </section>
-
-    <!-- Featured Recipe Module -->
-    <section id="featured-recipe">
-        <div class="container">
-            <div class="featured-recipe-box reveal">
-                <div class="featured-image">
-                    <div class="img-container" style="height: 100%;">
-                        <img src="https://picsum.photos/seed/featured-recipe/1200/1200" alt="Roasted Carrots" style="height: 100%; object-fit: cover;" referrerPolicy="no-referrer">
-                    </div>
-                </div>
-                <div class="featured-text">
-                    <span class="hero-tagline">Signature Dish</span>
-                    <h2>Roasted Heritage Carrots</h2>
-                    <p class="featured-intro">A study in sweetness and spice. Spiced maple glaze for a caramelized finish.</p>
-                    
-                    <h3>Ingredients</h3>
-                    <ul class="ingredients-list">
-                        <li>800g Heirloom carrots</li>
-                        <li>50ml Maple syrup (Grade A)</li>
-                        <li>2g Fresh thyme leaves</li>
-                        <li>Sea salt & Tellicherry pepper</li>
-                    </ul>
-
-                    <h3>The Process</h3>
-                    <div class="steps-list">
-                        <div class="step-item">
-                            <div class="step-content">
-                                <p>Toss heritage carrots in olive oil, sea salt, and fresh thyme.</p>
-                            </div>
-                        </div>
-                        <div class="step-item">
-                            <div class="step-content">
-                                <p>Roast at 200°C for 25 minutes until tender-crisp.</p>
-                            </div>
-                        </div>
-                        <div class="step-item">
-                            <div class="step-content">
-                                <p>Glaze with spiced maple syrup and return to heat for 5 minutes.</p>
-                            </div>
-                        </div>
-                        <div class="step-item">
-                            <div class="step-content">
-                                <p>Serve immediately with a touch of cold-pressed oil.</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Philosophy -->
-    <div id="philosophy" class="philosophy-bar">
-        <div class="container reveal">
-            <blockquote>“Good food doesn’t need complexity. It needs clarity.”</blockquote>
-        </div>
+<nav class="nav" id="nav">
+  <div class="container nav-inner">
+    <a href="#home" class="logo"><i class="fa-solid fa-shield-halved"></i><span>Muskim <b>Bouncer</b> Service</span></a>
+    <div class="nav-links" id="navLinks">
+      <a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a>
+      <a href="#why">Why Us</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a>
+      <a href="#contact" class="nav-cta">Hire Now</a>
     </div>
+    <button class="burger" id="burger" aria-label="Menu"><i class="fa-solid fa-bars"></i></button>
+  </div>
+</nav>
 
-    <!-- Contact -->
-    <section id="contact">
-        <div class="container">
-            <div class="contact reveal">
-                <h2>Get in touch</h2>
-                <div class="contact-links">
-                    <a href="mailto:hello@navrajgiri.com" class="contact-link">hello@navrajgiri.com</a>
-                    <a href="#" class="contact-link">@navraj.giri</a>
-                </div>
-            </div>
+<header class="hero" id="home">
+  <div class="container hero-grid">
+    <div class="reveal">
+      <span class="tag"><i class="fa-solid fa-medal"></i> India's Trusted Security Partner</span>
+      <h1>Professional <em>Bouncer & Security</em> Services You Can Trust</h1>
+      <p class="lead">Highly trained professionals delivering reliable safety for events, VIPs, corporates and personal protection — available 24/7 across India.</p>
+      <div class="cta-row">
+        <a href="#contact" class="btn btn-primary"><i class="fa-solid fa-bolt"></i> Hire Now</a>
+        <a href="#contact" class="btn btn-outline"><i class="fa-regular fa-file-lines"></i> Get Quote</a>
+      </div>
+      <div class="hero-stats">
+        <div class="hero-stat"><h3>10+</h3><p>Years Experience</p></div>
+        <div class="hero-stat"><h3>500+</h3><p>Events Secured</p></div>
+        <div class="hero-stat"><h3>200+</h3><p>Trained Guards</p></div>
+        <div class="hero-stat"><h3>24/7</h3><p>Availability</p></div>
+      </div>
+    </div>
+    <div class="hero-card reveal">
+      <h4>Why Clients Choose Us</h4>
+      <div class="hero-feature"><i class="fa-solid fa-user-shield"></i><div><b>Licensed & Verified</b><span>Background-checked, certified personnel.</span></div></div>
+      <div class="hero-feature"><i class="fa-solid fa-clock"></i><div><b>Rapid Deployment</b><span>Teams ready within hours, anywhere.</span></div></div>
+      <div class="hero-feature"><i class="fa-solid fa-headset"></i><div><b>Dedicated Support</b><span>Live coordination from start to finish.</span></div></div>
+      <div class="hero-feature"><i class="fa-solid fa-handshake"></i><div><b>Transparent Pricing</b><span>No hidden costs, flexible packages.</span></div></div>
+    </div>
+  </div>
+</header>
+
+<section class="about" id="about">
+  <div class="container about-grid">
+    <div class="about-img reveal">
+      <img src="https://images.unsplash.com/photo-1582750433449-648ed127bb54?auto=format&fit=crop&w=900&q=80" alt="Security team" />
+      <div class="badge"><i class="fa-solid fa-award"></i><div><b>10+ Years</b><span>Of Trusted Service</span></div></div>
+    </div>
+    <div class="about-text reveal">
+      <span class="tag">About Us</span>
+      <h2>Discipline, Strength & Reliability — In Every Mission</h2>
+      <p>Muskim Bouncer Service is one of India's most trusted private security agencies. Built on discipline and decades of combined field experience, we deploy elite, trained personnel for events, VIPs, corporates, and private clients.</p>
+      <p>Every guard is rigorously screened, professionally trained in conflict management, first aid, and crowd control — ensuring uncompromising safety wherever you need it.</p>
+      <div class="about-points">
+        <div class="about-point"><i class="fa-solid fa-dumbbell"></i><div><b>Elite Training</b><span>Tactical & combat ready</span></div></div>
+        <div class="about-point"><i class="fa-solid fa-id-badge"></i><div><b>Licensed Staff</b><span>Verified credentials</span></div></div>
+        <div class="about-point"><i class="fa-solid fa-people-group"></i><div><b>Strong Network</b><span>Pan-India coverage</span></div></div>
+        <div class="about-point"><i class="fa-solid fa-shield"></i><div><b>Insured Service</b><span>Complete peace of mind</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="container">
+    <div class="section-head reveal"><span class="tag">Our Services</span><h2>Complete Security Solutions Under One Roof</h2><p>From intimate gatherings to large-scale events and high-profile clients, we deliver tailored protection.</p></div>
+    <div class="services-grid">
+      <div class="service reveal"><div class="icon"><i class="fa-solid fa-calendar-check"></i></div><h3>Event Security</h3><p>Concerts, weddings, festivals — full-scale crowd & perimeter protection.</p><a href="#contact">Learn More <i class="fa-solid fa-arrow-right"></i></a></div>
+      <div class="service reveal"><div class="icon"><i class="fa-solid fa-user-tie"></i></div><h3>Personal Bodyguards</h3><p>Discreet, trained close-protection officers for individuals and families.</p><a href="#contact">Learn More <i class="fa-solid fa-arrow-right"></i></a></div>
+      <div class="service reveal"><div class="icon"><i class="fa-solid fa-crown"></i></div><h3>VIP Protection</h3><p>Executive protection for celebrities, politicians and dignitaries.</p><a href="#contact">Learn More <i class="fa-solid fa-arrow-right"></i></a></div>
+      <div class="service reveal"><div class="icon"><i class="fa-solid fa-building-shield"></i></div><h3>Corporate Security</h3><p>On-site guards, access control & surveillance for offices and factories.</p><a href="#contact">Learn More <i class="fa-solid fa-arrow-right"></i></a></div>
+      <div class="service reveal"><div class="icon"><i class="fa-solid fa-people-roof"></i></div><h3>Crowd Management</h3><p>Specialised teams to manage queues, entry/exit and large gatherings.</p><a href="#contact">Learn More <i class="fa-solid fa-arrow-right"></i></a></div>
+      <div class="service reveal"><div class="icon"><i class="fa-solid fa-truck-fast"></i></div><h3>Cash & Asset Escort</h3><p>Armed and unarmed escorts for cash and high-value asset transit.</p><a href="#contact">Learn More <i class="fa-solid fa-arrow-right"></i></a></div>
+    </div>
+  </div>
+</section>
+
+<section class="why" id="why">
+  <div class="container">
+    <div class="section-head reveal"><span class="tag">Why Choose Us</span><h2>Built on Trust, Powered by Professionals</h2><p>Five reasons clients across India choose Muskim Bouncer Service.</p></div>
+    <div class="why-grid">
+      <div class="why-card reveal"><i class="fa-solid fa-graduation-cap"></i><h4>Trained Professionals</h4><p>Certified, drilled & combat-ready</p></div>
+      <div class="why-card reveal"><i class="fa-solid fa-clock-rotate-left"></i><h4>24/7 Availability</h4><p>Round-the-clock service</p></div>
+      <div class="why-card reveal"><i class="fa-solid fa-bolt-lightning"></i><h4>Fast Response</h4><p>Deployment in under 2 hours</p></div>
+      <div class="why-card reveal"><i class="fa-solid fa-handshake-angle"></i><h4>Trusted Service</h4><p>500+ satisfied clients</p></div>
+      <div class="why-card reveal"><i class="fa-solid fa-tags"></i><h4>Affordable Pricing</h4><p>Flexible custom packages</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="gallery">
+  <div class="container">
+    <div class="section-head reveal"><span class="tag">Gallery</span><h2>Our Team in Action</h2><p>A glimpse of our personnel safeguarding events and VIPs across India.</p></div>
+    <div class="gallery-grid">
+      <div class="g-item tall reveal"><img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=800&q=80" alt="Bouncer team"><span class="label">Event Security</span></div>
+      <div class="g-item reveal"><img src="https://images.unsplash.com/photo-1588421357574-87938a86fa28?auto=format&fit=crop&w=800&q=80" alt="Bodyguard"><span class="label">Bodyguard</span></div>
+      <div class="g-item wide reveal"><img src="https://images.unsplash.com/photo-1577962917302-cd874c4e31d2?auto=format&fit=crop&w=1000&q=80" alt="VIP protection"><span class="label">VIP Protection</span></div>
+      <div class="g-item reveal"><img src="https://images.unsplash.com/photo-1605723517503-3cadb5818a0c?auto=format&fit=crop&w=800&q=80" alt="Crowd"><span class="label">Crowd Control</span></div>
+      <div class="g-item wide reveal"><img src="https://images.unsplash.com/photo-1573497019418-b400bb3ab074?auto=format&fit=crop&w=1000&q=80" alt="Corporate"><span class="label">Corporate Guard</span></div>
+      <div class="g-item tall reveal"><img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?auto=format&fit=crop&w=800&q=80" alt="Training"><span class="label">Training Drills</span></div>
+      <div class="g-item reveal"><img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=800&q=80" alt="Female guard"><span class="label">Female Guards</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="testimonials" id="testimonials">
+  <div class="container">
+    <div class="section-head reveal"><span class="tag">Testimonials</span><h2>What Our Clients Say</h2><p>Real feedback from clients we've protected across India.</p></div>
+    <div class="t-grid">
+      <div class="t-card reveal"><span class="quote">"</span><div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div><p>"Muskim's team handled our wedding of 1500+ guests flawlessly. Disciplined, polite and incredibly professional."</p><div class="t-author"><div class="avatar">RA</div><div><b>Rohit Aggarwal</b><span>Wedding Client, Delhi</span></div></div></div>
+      <div class="t-card reveal"><span class="quote">"</span><div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div><p>"We hired them for our annual corporate event in Mumbai. Crowd management was top-notch and guards always alert."</p><div class="t-author"><div class="avatar">PS</div><div><b>Priya Sharma</b><span>HR Director, TechCorp</span></div></div></div>
+      <div class="t-card reveal"><span class="quote">"</span><div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div><p>"Personal bodyguard service was discreet and professional. I felt completely safe during my entire India tour."</p><div class="t-author"><div class="avatar">AK</div><div><b>Arjun Kapoor</b><span>Business Executive</span></div></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="container">
+    <div class="section-head reveal"><span class="tag">Get In Touch</span><h2>Hire Trusted Security Today</h2><p>Tell us about your requirement — our team responds within 30 minutes.</p></div>
+    <div class="contact-grid">
+      <div class="contact-info reveal">
+        <h3>Contact Information</h3>
+        <p>Reach out anytime — we're available 24/7 across India.</p>
+        <div class="info-row"><i class="fa-solid fa-phone"></i><div><b>Phone</b><span>+91 98765 43210</span></div></div>
+        <div class="info-row"><i class="fa-solid fa-envelope"></i><div><b>Email</b><span>info@muskimbouncer.in</span></div></div>
+        <div class="info-row"><i class="fa-solid fa-location-dot"></i><div><b>Head Office</b><span>123 Security Plaza, Connaught Place, New Delhi, India</span></div></div>
+        <div class="info-row"><i class="fa-solid fa-clock"></i><div><b>Working Hours</b><span>24 Hours / 7 Days</span></div></div>
+        <a href="https://wa.me/919876543210" class="whatsapp-btn" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i> Chat on WhatsApp</a>
+      </div>
+      <form class="contact-form reveal" onsubmit="event.preventDefault();alert('Thank you! We will contact you within 30 minutes.');this.reset();">
+        <h3>Request a Quote</h3>
+        <p>Fill out the form and our team will get back to you shortly.</p>
+        <div class="field"><label>Full Name</label><input type="text" required placeholder="John Doe"></div>
+        <div class="field"><label>Phone Number</label><input type="tel" required placeholder="+91 98765 43210"></div>
+        <div class="field"><label>Your Message</label><textarea required placeholder="Tell us about your security requirement..."></textarea></div>
+        <button type="submit" class="submit">Send Message <i class="fa-solid fa-paper-plane"></i></button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="f-grid">
+      <div class="f-col">
+        <div class="f-brand"><i class="fa-solid fa-shield-halved"></i> Muskim Bouncer Service</div>
+        <p>India's most trusted security agency providing trained bouncers, bodyguards and corporate guards across the nation.</p>
+        <div class="socials">
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
         </div>
-    </section>
+      </div>
+      <div class="f-col"><h4>Quick Links</h4><ul><li><a href="#home">Home</a></li><li><a href="#about">About</a></li><li><a href="#services">Services</a></li><li><a href="#gallery">Gallery</a></li><li><a href="#contact">Contact</a></li></ul></div>
+      <div class="f-col"><h4>Services</h4><ul><li><a href="#services">Event Security</a></li><li><a href="#services">Personal Bodyguards</a></li><li><a href="#services">VIP Protection</a></li><li><a href="#services">Corporate Security</a></li><li><a href="#services">Crowd Management</a></li></ul></div>
+      <div class="f-col"><h4>Contact</h4><ul>
+        <li><i class="fa-solid fa-phone" style="color:var(--gold);margin-right:8px"></i> +91 98765 43210</li>
+        <li><i class="fa-solid fa-envelope" style="color:var(--gold);margin-right:8px"></i> info@muskimbouncer.in</li>
+        <li><i class="fa-solid fa-location-dot" style="color:var(--gold);margin-right:8px"></i> Connaught Place, New Delhi</li>
+        <li><i class="fa-brands fa-whatsapp" style="color:var(--gold);margin-right:8px"></i> WhatsApp 24/7</li>
+      </ul></div>
+    </div>
+    <div class="f-bottom">© 2025 <b>Muskim Bouncer Service</b>. All Rights Reserved. Designed with discipline & strength.</div>
+  </div>
+</footer>
 
-    <!-- Footer -->
-    <footer>
-        <div class="container">
-            <div class="footer-name">NAVRAJ GIRI</div>
-            <div class="copyright">&copy; 2026 Crafted with Intention</div>
-        </div>
-    </footer>
+<script>
+  const nav=document.getElementById('nav');
+  window.addEventListener('scroll',()=>nav.classList.toggle('scrolled',window.scrollY>20));
+  const burger=document.getElementById('burger'),links=document.getElementById('navLinks');
+  burger.addEventListener('click',()=>links.classList.toggle('open'));
+  links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>links.classList.remove('open')));
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+  document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
 
-    <script>
-        // Reveal on Scroll
-        const observer = new IntersectionObserver((entries) => {
-            entries.forEach(entry => {
-                if (entry.isIntersecting) {
-                    entry.target.classList.add('active');
-                }
-            });
-        }, {
-            threshold: 0.1
-        });
+<div class="float-actions">
+  <a href="https://wa.me/919876543210?text=Hi%20Muskim%20Bouncer%20Service%2C%20I%20need%20security%20services." target="_blank" rel="noopener" class="float-btn wa" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i><span class="tip">Chat on WhatsApp</span></a>
+  <a href="tel:+919876543210" class="float-btn call" aria-label="Call Now"><i class="fa-solid fa-phone"></i><span class="tip">Call Now</span></a>
+</div>
 
-        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
-    </script>
 </body>
 </html>
