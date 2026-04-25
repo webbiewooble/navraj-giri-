@@ -3,372 +3,424 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Muskim Bouncer Service — Professional Security & Bouncers in India</title>
-<meta name="description" content="Muskim Bouncer Service offers trained bouncers, VIP protection, event security, personal bodyguards and 24/7 corporate security across India." />
+<title>Shabana Group of Foundation (India) — Seva hi hamara dharm</title>
+<meta name="description" content="Shabana Group of Foundation (India) — NGO serving humanity through food, education, employment, women empowerment, healthcare and disaster relief." />
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 <style>
-  :root{--navy:#0b1f3a;--navy-2:#102a52;--gold:#d4a017;--gold-2:#f1c542;--red:#d92027;--bg:#fff;--soft:#f5f7fb;--text:#1a2238;--muted:#5b6478;--border:#e6eaf2;--shadow:0 10px 30px rgba(11,31,58,.08);--shadow-lg:0 20px 50px rgba(11,31,58,.15);--radius:16px}
-  *{box-sizing:border-box;margin:0;padding:0}
-  html{scroll-behavior:smooth}
-  body{font-family:'Poppins',system-ui,sans-serif;color:var(--text);background:var(--bg);line-height:1.6;overflow-x:hidden}
-  img{max-width:100%;display:block}
-  a{color:inherit;text-decoration:none}
-  .container{width:min(1200px,92%);margin:0 auto}
-  section{padding:90px 0;position:relative}
-  .section-head{text-align:center;max-width:720px;margin:0 auto 50px}
-  .section-head .tag{display:inline-block;color:var(--gold);font-weight:600;letter-spacing:3px;text-transform:uppercase;font-size:13px;margin-bottom:10px}
-  .section-head h2{font-size:clamp(28px,4vw,42px);font-weight:700;color:var(--navy);line-height:1.2;margin-bottom:14px}
-  .section-head p{color:var(--muted)}
-  .nav{position:fixed;top:0;left:0;right:0;z-index:50;background:rgba(255,255,255,.85);backdrop-filter:blur(14px);border-bottom:1px solid transparent;transition:.3s}
-  .nav.scrolled{box-shadow:var(--shadow);border-bottom-color:var(--border);background:rgba(255,255,255,.95)}
-  .nav-inner{display:flex;align-items:center;justify-content:space-between;padding:16px 0}
-  .logo{display:flex;align-items:center;gap:10px;font-weight:700;color:var(--navy);font-size:18px}
-  .logo i{color:var(--gold);font-size:24px}
-  .logo span b{color:var(--red)}
-  .nav-links{display:flex;gap:34px;align-items:center}
-  .nav-links a{font-weight:500;font-size:15px;position:relative}
-  .nav-links a::after{content:"";position:absolute;left:0;bottom:-6px;height:2px;width:0;background:var(--gold);transition:.3s}
-  .nav-links a:hover::after{width:100%}
-  .nav-cta{background:var(--navy);color:#fff;padding:10px 20px;border-radius:999px;font-size:14px;transition:.3s}
-  .nav-cta:hover{background:var(--gold);color:var(--navy)}
-  .burger{display:none;background:none;border:none;font-size:24px;color:var(--navy);cursor:pointer}
-  .hero{min-height:100vh;display:flex;align-items:center;color:#fff;padding-top:90px;position:relative;overflow:hidden;background:linear-gradient(120deg,rgba(11,31,58,.92),rgba(11,31,58,.7) 55%,rgba(11,31,58,.4)),url('https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=1920&q=80') center/cover}
-  .hero::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 80% 20%,rgba(212,160,23,.25),transparent 50%)}
-  .hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:50px;align-items:center;position:relative;z-index:2}
-  .hero .tag{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2);padding:8px 16px;border-radius:999px;font-size:13px;font-weight:500;margin-bottom:22px}
-  .hero .tag i{color:var(--gold-2)}
-  .hero h1{font-size:clamp(34px,5vw,58px);font-weight:800;line-height:1.1;letter-spacing:-.5px;margin-bottom:20px}
-  .hero h1 em{font-style:normal;color:var(--gold-2)}
-  .hero p.lead{font-size:17px;opacity:.9;max-width:560px;margin-bottom:34px}
-  .cta-row{display:flex;gap:14px;flex-wrap:wrap}
-  .btn{display:inline-flex;align-items:center;gap:10px;padding:15px 28px;border-radius:999px;font-weight:600;font-size:15px;cursor:pointer;border:none;transition:.3s}
-  .btn-primary{background:var(--gold);color:var(--navy)}
-  .btn-primary:hover{background:var(--gold-2);transform:translateY(-3px);box-shadow:0 12px 30px rgba(212,160,23,.4)}
-  .btn-outline{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.5)}
-  .btn-outline:hover{background:#fff;color:var(--navy);border-color:#fff}
-  .hero-stats{display:flex;gap:30px;margin-top:50px;flex-wrap:wrap}
-  .hero-stat h3{font-size:30px;font-weight:700;color:var(--gold-2)}
-  .hero-stat p{font-size:13px;opacity:.8;text-transform:uppercase;letter-spacing:1.5px}
-  .hero-card{background:rgba(255,255,255,.08);backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.18);border-radius:24px;padding:30px}
-  .hero-card h4{font-size:20px;margin-bottom:18px;font-weight:600}
-  .hero-feature{display:flex;gap:14px;align-items:flex-start;padding:14px 0;border-bottom:1px solid rgba(255,255,255,.12)}
-  .hero-feature:last-child{border-bottom:none}
-  .hero-feature i{width:42px;height:42px;border-radius:12px;background:rgba(212,160,23,.2);display:grid;place-items:center;color:var(--gold-2);flex-shrink:0}
-  .hero-feature b{display:block;font-weight:600;margin-bottom:2px}
-  .hero-feature span{font-size:13px;opacity:.8}
-  .about{background:var(--soft)}
-  .about-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:60px;align-items:center}
-  .about-img{position:relative;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-lg)}
-  .about-img img{width:100%;height:480px;object-fit:cover}
-  .about-img .badge{position:absolute;bottom:20px;left:20px;background:#fff;padding:18px 22px;border-radius:14px;display:flex;gap:14px;align-items:center;box-shadow:var(--shadow)}
-  .about-img .badge i{font-size:32px;color:var(--gold)}
-  .about-img .badge b{display:block;color:var(--navy);font-size:22px}
-  .about-img .badge span{font-size:12px;color:var(--muted)}
-  .about-text .tag{color:var(--gold);font-weight:600;letter-spacing:3px;text-transform:uppercase;font-size:13px}
-  .about-text h2{font-size:clamp(28px,4vw,40px);color:var(--navy);font-weight:700;margin:10px 0 18px;line-height:1.2}
-  .about-text p{color:var(--muted);margin-bottom:18px}
-  .about-points{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:20px}
-  .about-point{display:flex;gap:12px;align-items:flex-start}
-  .about-point i{width:38px;height:38px;border-radius:10px;background:rgba(212,160,23,.15);color:var(--gold);display:grid;place-items:center;flex-shrink:0}
-  .about-point b{display:block;color:var(--navy);font-weight:600;font-size:15px}
-  .about-point span{font-size:13px;color:var(--muted)}
-  .services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
-  .service{background:#fff;border:1px solid var(--border);border-radius:var(--radius);padding:34px 28px;transition:.4s;position:relative;overflow:hidden}
-  .service::before{content:"";position:absolute;top:0;left:0;width:100%;height:4px;background:linear-gradient(90deg,var(--gold),var(--red));transform:scaleX(0);transform-origin:left;transition:.4s}
-  .service:hover{transform:translateY(-10px);box-shadow:var(--shadow-lg);border-color:transparent}
-  .service:hover::before{transform:scaleX(1)}
-  .service .icon{width:62px;height:62px;border-radius:16px;background:linear-gradient(135deg,var(--navy),var(--navy-2));color:var(--gold-2);display:grid;place-items:center;font-size:26px;margin-bottom:20px;transition:.4s}
-  .service:hover .icon{background:linear-gradient(135deg,var(--gold),var(--gold-2));color:var(--navy)}
-  .service h3{font-size:20px;color:var(--navy);font-weight:600;margin-bottom:10px}
-  .service p{color:var(--muted);font-size:14.5px;margin-bottom:16px}
-  .service a{color:var(--navy);font-weight:600;font-size:14px;display:inline-flex;gap:6px;align-items:center;transition:.3s}
-  .service a:hover{color:var(--gold);gap:12px}
-  .why{background:linear-gradient(180deg,#fff,var(--soft))}
-  .why-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:20px}
-  .why-card{background:#fff;border-radius:var(--radius);padding:30px 22px;text-align:center;border:1px solid var(--border);transition:.3s}
-  .why-card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:var(--gold)}
-  .why-card i{width:64px;height:64px;border-radius:50%;background:linear-gradient(135deg,rgba(212,160,23,.15),rgba(217,32,39,.1));color:var(--gold);display:grid;place-items:center;font-size:26px;margin:0 auto 16px}
-  .why-card h4{color:var(--navy);font-size:16px;font-weight:600;margin-bottom:6px}
-  .why-card p{font-size:13px;color:var(--muted)}
-  .gallery-grid{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:220px;gap:16px}
-  .g-item{position:relative;overflow:hidden;border-radius:var(--radius);box-shadow:var(--shadow);cursor:pointer}
-  .g-item img{width:100%;height:100%;object-fit:cover;transition:.6s}
-  .g-item::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 50%,rgba(11,31,58,.85));opacity:0;transition:.4s}
-  .g-item .label{position:absolute;left:18px;bottom:18px;color:#fff;font-weight:600;transform:translateY(20px);opacity:0;transition:.4s;z-index:2}
-  .g-item:hover img{transform:scale(1.1)}
-  .g-item:hover::after{opacity:1}
-  .g-item:hover .label{transform:translateY(0);opacity:1}
-  .g-item.tall{grid-row:span 2}
-  .g-item.wide{grid-column:span 2}
-  .testimonials{background:var(--soft)}
-  .t-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
-  .t-card{background:#fff;padding:32px;border-radius:var(--radius);position:relative;box-shadow:var(--shadow);transition:.3s}
-  .t-card:hover{transform:translateY(-6px)}
-  .t-card .quote{position:absolute;top:20px;right:24px;font-size:50px;color:var(--gold);opacity:.25;font-family:serif;line-height:1}
-  .t-card .stars{color:var(--gold);margin-bottom:14px}
-  .t-card p{color:var(--muted);font-size:15px;font-style:italic;margin-bottom:22px}
-  .t-author{display:flex;gap:14px;align-items:center}
-  .t-author .avatar{width:50px;height:50px;border-radius:50%;background:linear-gradient(135deg,var(--navy),var(--gold));color:#fff;display:grid;place-items:center;font-weight:700}
-  .t-author b{display:block;color:var(--navy);font-size:15px}
-  .t-author span{font-size:13px;color:var(--muted)}
-  .contact-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:50px;align-items:stretch}
-  .contact-info{background:linear-gradient(160deg,var(--navy),var(--navy-2));color:#fff;border-radius:var(--radius);padding:40px;position:relative;overflow:hidden}
-  .contact-info::before{content:"";position:absolute;right:-60px;top:-60px;width:220px;height:220px;border-radius:50%;background:radial-gradient(circle,rgba(212,160,23,.3),transparent 70%)}
-  .contact-info h3{font-size:24px;font-weight:700;margin-bottom:10px;position:relative}
-  .contact-info > p{opacity:.85;margin-bottom:30px;font-size:14.5px;position:relative}
-  .info-row{display:flex;gap:16px;align-items:flex-start;padding:16px 0;border-bottom:1px solid rgba(255,255,255,.12);position:relative}
-  .info-row:last-of-type{border-bottom:none}
-  .info-row i{width:44px;height:44px;border-radius:12px;background:rgba(212,160,23,.18);color:var(--gold-2);display:grid;place-items:center;flex-shrink:0}
-  .info-row b{display:block;font-weight:500;font-size:13px;opacity:.7;margin-bottom:2px}
-  .info-row span{font-size:15px;font-weight:500}
-  .whatsapp-btn{display:inline-flex;align-items:center;gap:10px;background:#25d366;color:#fff;padding:14px 24px;border-radius:999px;font-weight:600;margin-top:24px;transition:.3s;position:relative}
-  .whatsapp-btn:hover{transform:translateY(-3px);box-shadow:0 10px 25px rgba(37,211,102,.4)}
-  .contact-form{background:#fff;border-radius:var(--radius);padding:40px;border:1px solid var(--border);box-shadow:var(--shadow)}
-  .contact-form h3{color:var(--navy);font-size:24px;font-weight:700;margin-bottom:8px}
-  .contact-form > p{color:var(--muted);margin-bottom:25px;font-size:14.5px}
-  .field{margin-bottom:18px}
-  .field label{display:block;font-size:13px;font-weight:600;color:var(--navy);margin-bottom:6px}
-  .field input,.field textarea{width:100%;padding:14px 16px;border:1.5px solid var(--border);border-radius:12px;font-family:inherit;font-size:15px;transition:.3s;background:var(--soft)}
-  .field input:focus,.field textarea:focus{outline:none;border-color:var(--gold);background:#fff}
-  .field textarea{resize:vertical;min-height:120px}
-  .submit{width:100%;background:var(--navy);color:#fff;padding:15px;border-radius:12px;font-weight:600;font-size:15px;border:none;cursor:pointer;transition:.3s}
-  .submit:hover{background:var(--gold);color:var(--navy)}
-  footer{background:#06152d;color:#cbd2e0;padding:70px 0 0}
-  .f-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:40px;padding-bottom:50px}
-  .f-col h4{color:#fff;font-size:16px;font-weight:600;margin-bottom:20px;position:relative;padding-bottom:10px}
-  .f-col h4::after{content:"";position:absolute;left:0;bottom:0;width:32px;height:2px;background:var(--gold)}
-  .f-col p,.f-col li{font-size:14px;color:#9aa3b6;margin-bottom:10px}
-  .f-col ul{list-style:none}
-  .f-col a{transition:.3s;display:inline-block}
-  .f-col a:hover{color:var(--gold);transform:translateX(4px)}
-  .f-brand{display:flex;align-items:center;gap:10px;color:#fff;font-weight:700;font-size:18px;margin-bottom:14px}
-  .f-brand i{color:var(--gold)}
-  .socials{display:flex;gap:10px;margin-top:16px}
-  .socials a{width:38px;height:38px;border-radius:10px;background:rgba(255,255,255,.06);display:grid;place-items:center;color:#cbd2e0;transition:.3s}
-  .socials a:hover{background:var(--gold);color:var(--navy);transform:translateY(-3px)}
-  .f-bottom{border-top:1px solid rgba(255,255,255,.08);padding:20px 0;text-align:center;font-size:13px;color:#7a8295}
-  .f-bottom b{color:var(--gold)}
-  .reveal{opacity:0;transform:translateY(30px);transition:.8s cubic-bezier(.2,.7,.3,1)}
-  .reveal.in{opacity:1;transform:translateY(0)}
-  .float-actions{position:fixed;right:20px;bottom:20px;z-index:60;display:flex;flex-direction:column;gap:12px}
-  .float-btn{width:58px;height:58px;border-radius:50%;display:grid;place-items:center;color:#fff;font-size:24px;box-shadow:0 10px 25px rgba(0,0,0,.25);transition:.3s;position:relative}
-  .float-btn:hover{transform:translateY(-4px) scale(1.05)}
-  .float-btn.wa{background:#25d366}
-  .float-btn.call{background:var(--red)}
-  .float-btn::before{content:"";position:absolute;inset:0;border-radius:50%;background:inherit;opacity:.5;animation:pulseRing 2s infinite;z-index:-1}
-  @keyframes pulseRing{0%{transform:scale(1);opacity:.5}100%{transform:scale(1.6);opacity:0}}
-  .float-btn .tip{position:absolute;right:70px;top:50%;transform:translateY(-50%);background:var(--navy);color:#fff;padding:6px 12px;border-radius:8px;font-size:13px;font-weight:500;white-space:nowrap;opacity:0;pointer-events:none;transition:.3s}
-  .float-btn:hover .tip{opacity:1;right:74px}
-  @media (max-width:680px){.float-btn{width:52px;height:52px;font-size:22px}.float-btn .tip{display:none}}
-  @media (max-width:992px){
-    .hero-grid,.about-grid,.contact-grid{grid-template-columns:1fr;gap:40px}
-    .services-grid,.t-grid{grid-template-columns:repeat(2,1fr)}
-    .why-grid{grid-template-columns:repeat(3,1fr)}
-    .gallery-grid{grid-template-columns:repeat(3,1fr)}
-    .f-grid{grid-template-columns:1fr 1fr;gap:30px}
-    .about-img img{height:380px}
+  :root{
+    --green:#0f5132;
+    --green-dark:#0a3d24;
+    --green-light:#1a7a4c;
+    --gold:#d4a437;
+    --gold-light:#e8c057;
+    --white:#ffffff;
+    --bg:#f8faf8;
+    --text:#1f2937;
+    --muted:#6b7280;
+    --shadow:0 10px 30px rgba(15,81,50,.08);
+    --shadow-lg:0 20px 50px rgba(15,81,50,.15);
   }
-  @media (max-width:680px){
-    section{padding:70px 0}
-    .nav-links{position:fixed;top:70px;left:0;right:0;background:#fff;flex-direction:column;padding:24px;gap:18px;transform:translateY(-150%);transition:.4s;box-shadow:var(--shadow);border-top:1px solid var(--border)}
-    .nav-links.open{transform:translateY(0)}
-    .burger{display:block}
-    .nav-cta{display:none}
-    .services-grid,.t-grid,.why-grid,.gallery-grid{grid-template-columns:1fr}
-    .gallery-grid{grid-auto-rows:200px}
-    .g-item.tall,.g-item.wide{grid-row:auto;grid-column:auto}
-    .about-points{grid-template-columns:1fr}
-    .f-grid{grid-template-columns:1fr;gap:30px}
-    .hero-stats{gap:18px}
-    .hero-stat h3{font-size:24px}
-    .contact-info,.contact-form{padding:28px}
-    .cta-row .btn{flex:1;justify-content:center}
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth;scroll-padding-top:80px}
+  body{font-family:'Poppins',sans-serif;color:var(--text);background:var(--bg);line-height:1.6;-webkit-font-smoothing:antialiased}
+  img{max-width:100%;display:block}
+  a{text-decoration:none;color:inherit}
+  .container{max-width:1200px;margin:0 auto;padding:0 24px}
+  .section{padding:90px 0}
+  .section-title{text-align:center;margin-bottom:50px}
+  .section-title span{color:var(--gold);font-weight:600;letter-spacing:2px;font-size:.85rem;text-transform:uppercase}
+  .section-title h2{font-size:2.4rem;color:var(--green-dark);margin-top:8px;font-weight:700}
+  .section-title p{color:var(--muted);max-width:600px;margin:14px auto 0}
+  .divider{width:60px;height:3px;background:var(--gold);margin:14px auto 0;border-radius:3px}
+
+  /* NAVBAR */
+  .navbar{position:fixed;top:0;left:0;right:0;background:rgba(255,255,255,.97);backdrop-filter:blur(10px);box-shadow:0 2px 12px rgba(0,0,0,.06);z-index:1000;transition:.3s}
+  .nav-wrap{display:flex;align-items:center;justify-content:space-between;padding:16px 24px;max-width:1200px;margin:0 auto}
+  .logo{display:flex;align-items:center;gap:12px;font-weight:700;color:var(--green-dark)}
+  .logo-icon{width:44px;height:44px;background:linear-gradient(135deg,var(--green),var(--green-light));color:#fff;display:flex;align-items:center;justify-content:center;border-radius:50%;font-size:1.1rem;box-shadow:var(--shadow)}
+  .logo-text{font-size:1.05rem;line-height:1.1}
+  .logo-text small{display:block;font-size:.7rem;color:var(--gold);font-weight:500;letter-spacing:1px}
+  .nav-links{display:flex;gap:30px;list-style:none}
+  .nav-links a{color:var(--text);font-weight:500;font-size:.95rem;position:relative;transition:.3s}
+  .nav-links a:hover{color:var(--green)}
+  .nav-links a::after{content:'';position:absolute;bottom:-6px;left:0;width:0;height:2px;background:var(--gold);transition:.3s}
+  .nav-links a:hover::after{width:100%}
+  .nav-cta{background:var(--green);color:#fff !important;padding:10px 22px;border-radius:30px;font-weight:600;transition:.3s}
+  .nav-cta:hover{background:var(--gold);color:#fff !important;transform:translateY(-2px)}
+  .nav-cta::after{display:none}
+  .menu-toggle{display:none;background:none;border:none;font-size:1.4rem;color:var(--green-dark);cursor:pointer}
+
+  /* HERO */
+  .hero{min-height:100vh;position:relative;display:flex;align-items:center;color:#fff;overflow:hidden;padding-top:80px}
+  .hero::before{content:'';position:absolute;inset:0;background:linear-gradient(135deg,rgba(10,61,36,.92),rgba(15,81,50,.85)),url('https://images.unsplash.com/photo-1593113598332-cd288d649433?w=1600&q=80') center/cover no-repeat;z-index:-1}
+  .hero-content{max-width:850px;margin:0 auto;text-align:center;padding:60px 20px}
+  .hero-badge{display:inline-block;background:rgba(212,164,55,.2);color:var(--gold-light);padding:8px 20px;border-radius:30px;font-size:.85rem;font-weight:500;margin-bottom:20px;border:1px solid rgba(212,164,55,.4)}
+  .hero h1{font-size:3.4rem;font-weight:800;line-height:1.15;margin-bottom:18px}
+  .hero h1 span{color:var(--gold)}
+  .tagline{font-size:1.25rem;color:var(--gold-light);font-style:italic;margin-bottom:14px;font-weight:500}
+  .hero-desc{font-size:1.05rem;opacity:.9;margin-bottom:36px;max-width:650px;margin-left:auto;margin-right:auto}
+  .hero-cta{display:flex;gap:16px;justify-content:center;flex-wrap:wrap}
+  .btn{padding:14px 32px;border-radius:30px;font-weight:600;font-size:.95rem;transition:.3s;display:inline-flex;align-items:center;gap:8px;border:none;cursor:pointer;font-family:inherit}
+  .btn-primary{background:var(--gold);color:var(--green-dark)}
+  .btn-primary:hover{background:var(--gold-light);transform:translateY(-3px);box-shadow:0 10px 25px rgba(212,164,55,.4)}
+  .btn-outline{background:transparent;color:#fff;border:2px solid #fff}
+  .btn-outline:hover{background:#fff;color:var(--green-dark);transform:translateY(-3px)}
+
+  /* ABOUT */
+  .about{background:#fff}
+  .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+  .about-img{position:relative;border-radius:20px;overflow:hidden;box-shadow:var(--shadow-lg)}
+  .about-img img{width:100%;height:480px;object-fit:cover}
+  .about-img::after{content:'';position:absolute;bottom:-20px;right:-20px;width:140px;height:140px;background:var(--gold);border-radius:20px;z-index:-1}
+  .about-text span.tag{color:var(--gold);font-weight:600;letter-spacing:2px;font-size:.85rem;text-transform:uppercase}
+  .about-text h2{font-size:2.2rem;color:var(--green-dark);margin:8px 0 20px;font-weight:700;line-height:1.2}
+  .about-text p{color:var(--muted);margin-bottom:18px}
+  .about-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:30px}
+  .stat{text-align:center;padding:20px 10px;background:var(--bg);border-radius:14px;border-bottom:3px solid var(--gold)}
+  .stat h3{font-size:1.8rem;color:var(--green);font-weight:700}
+  .stat p{font-size:.85rem;color:var(--muted);margin:0}
+
+  /* SERVICES */
+  .services{background:var(--bg)}
+  .services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+  .service-card{background:#fff;padding:36px 28px;border-radius:18px;text-align:center;transition:.4s;border:1px solid #eef2ee;position:relative;overflow:hidden}
+  .service-card::before{content:'';position:absolute;top:0;left:0;right:0;height:4px;background:var(--gold);transform:scaleX(0);transition:.4s;transform-origin:left}
+  .service-card:hover{transform:translateY(-8px);box-shadow:var(--shadow-lg);border-color:transparent}
+  .service-card:hover::before{transform:scaleX(1)}
+  .service-icon{width:75px;height:75px;background:linear-gradient(135deg,var(--green),var(--green-light));color:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1.7rem;margin:0 auto 22px;transition:.4s}
+  .service-card:hover .service-icon{background:linear-gradient(135deg,var(--gold),var(--gold-light));transform:rotate(8deg) scale(1.05)}
+  .service-card h3{color:var(--green-dark);margin-bottom:12px;font-size:1.2rem}
+  .service-card p{color:var(--muted);font-size:.95rem}
+
+  /* GALLERY */
+  .gallery{background:#fff}
+  .gallery-grid{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:200px;gap:14px}
+  .gallery-item{overflow:hidden;border-radius:14px;position:relative;cursor:pointer}
+  .gallery-item img{width:100%;height:100%;object-fit:cover;transition:.5s}
+  .gallery-item:hover img{transform:scale(1.08)}
+  .gallery-item::after{content:'';position:absolute;inset:0;background:linear-gradient(to top,rgba(10,61,36,.7),transparent 60%);opacity:0;transition:.4s}
+  .gallery-item:hover::after{opacity:1}
+  .gallery-item .label{position:absolute;bottom:16px;left:16px;color:#fff;font-weight:600;opacity:0;transform:translateY(10px);transition:.4s;z-index:1}
+  .gallery-item:hover .label{opacity:1;transform:translateY(0)}
+  .gallery-item.tall{grid-row:span 2}
+  .gallery-item.wide{grid-column:span 2}
+
+  /* PROGRAMS */
+  .programs{background:linear-gradient(135deg,var(--green-dark),var(--green));color:#fff}
+  .programs .section-title h2{color:#fff}
+  .programs .section-title p{color:rgba(255,255,255,.8)}
+  .programs-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+  .program-card{background:rgba(255,255,255,.06);backdrop-filter:blur(10px);padding:36px 28px;border-radius:18px;border:1px solid rgba(255,255,255,.12);transition:.4s}
+  .program-card:hover{background:rgba(255,255,255,.1);transform:translateY(-6px);border-color:var(--gold)}
+  .program-num{font-size:2.5rem;color:var(--gold);font-weight:800;opacity:.6;line-height:1}
+  .program-card h3{font-size:1.3rem;margin:14px 0 12px;color:var(--gold-light)}
+  .program-card p{opacity:.85;font-size:.95rem}
+
+  /* DONATE */
+  .donate{background:url('https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=1600&q=80') center/cover fixed no-repeat;position:relative;color:#fff;text-align:center}
+  .donate::before{content:'';position:absolute;inset:0;background:linear-gradient(135deg,rgba(10,61,36,.95),rgba(15,81,50,.92))}
+  .donate .container{position:relative;z-index:1}
+  .donate-icon{font-size:3rem;color:var(--gold);margin-bottom:20px}
+  .donate h2{font-size:2.6rem;margin-bottom:18px;font-weight:700}
+  .donate .quote{font-size:1.3rem;color:var(--gold-light);font-style:italic;margin-bottom:14px;font-weight:500}
+  .donate p{max-width:650px;margin:0 auto 36px;opacity:.9}
+  .donate-cta{display:flex;gap:16px;justify-content:center;flex-wrap:wrap}
+
+  /* CONTACT */
+  .contact{background:var(--bg)}
+  .contact-grid{display:grid;grid-template-columns:1fr 1.3fr;gap:50px}
+  .contact-info{background:linear-gradient(135deg,var(--green-dark),var(--green));color:#fff;padding:40px 32px;border-radius:20px;box-shadow:var(--shadow-lg)}
+  .contact-info h3{font-size:1.5rem;margin-bottom:8px;color:var(--gold-light)}
+  .contact-info > p{opacity:.85;margin-bottom:30px;font-size:.95rem}
+  .contact-item{display:flex;gap:16px;margin-bottom:24px;align-items:flex-start}
+  .contact-item i{width:44px;height:44px;background:rgba(212,164,55,.2);color:var(--gold);border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0;border:1px solid rgba(212,164,55,.3)}
+  .contact-item h4{font-size:.95rem;margin-bottom:4px;color:var(--gold-light)}
+  .contact-item p,.contact-item a{font-size:.9rem;opacity:.9;line-height:1.5}
+  .contact-form{background:#fff;padding:40px;border-radius:20px;box-shadow:var(--shadow)}
+  .form-group{margin-bottom:20px}
+  .form-group label{display:block;margin-bottom:8px;font-weight:500;font-size:.9rem;color:var(--green-dark)}
+  .form-group input,.form-group textarea{width:100%;padding:13px 16px;border:1.5px solid #e5e7eb;border-radius:10px;font-family:inherit;font-size:.95rem;transition:.3s;background:#fafafa}
+  .form-group input:focus,.form-group textarea:focus{outline:none;border-color:var(--green);background:#fff}
+  .form-group textarea{resize:vertical;min-height:130px}
+  .contact-form .btn-primary{width:100%;justify-content:center}
+
+  /* FOOTER */
+  .footer{background:var(--green-dark);color:#fff;padding:60px 0 0}
+  .footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:40px;padding-bottom:40px}
+  .footer-col h4{color:var(--gold);margin-bottom:18px;font-size:1.05rem;font-weight:600}
+  .footer-col p,.footer-col a{color:rgba(255,255,255,.75);font-size:.9rem;line-height:1.8;transition:.3s}
+  .footer-col a{display:block}
+  .footer-col a:hover{color:var(--gold);padding-left:5px}
+  .footer-col .logo{color:#fff;margin-bottom:16px}
+  .footer-col .logo-text{color:#fff}
+  .social-links{display:flex;gap:12px;margin-top:16px}
+  .social-links a{width:38px;height:38px;background:rgba(255,255,255,.08);border-radius:50%;display:flex;align-items:center;justify-content:center;padding:0;transition:.3s}
+  .social-links a:hover{background:var(--gold);transform:translateY(-3px);padding:0}
+  .footer-bottom{border-top:1px solid rgba(255,255,255,.1);padding:22px 0;text-align:center;font-size:.85rem;color:rgba(255,255,255,.6)}
+  .footer-bottom span{color:var(--gold)}
+
+  /* RESPONSIVE */
+  @media(max-width:992px){
+    .about-grid,.contact-grid{grid-template-columns:1fr;gap:40px}
+    .services-grid,.programs-grid{grid-template-columns:repeat(2,1fr)}
+    .gallery-grid{grid-template-columns:repeat(2,1fr)}
+    .footer-grid{grid-template-columns:1fr 1fr;gap:30px}
+    .hero h1{font-size:2.6rem}
+  }
+  @media(max-width:768px){
+    .section{padding:70px 0}
+    .nav-links{position:fixed;top:74px;left:0;right:0;background:#fff;flex-direction:column;padding:24px;gap:18px;box-shadow:var(--shadow);transform:translateY(-150%);transition:.4s}
+    .nav-links.active{transform:translateY(0)}
+    .menu-toggle{display:block}
+    .hero h1{font-size:2.1rem}
+    .tagline{font-size:1.05rem}
+    .section-title h2,.donate h2{font-size:1.8rem}
+    .services-grid,.programs-grid{grid-template-columns:1fr}
+    .about-stats{grid-template-columns:repeat(3,1fr);gap:10px}
+    .stat h3{font-size:1.4rem}
+    .footer-grid{grid-template-columns:1fr;text-align:center}
+    .footer-col .logo{justify-content:center}
+    .social-links{justify-content:center}
+    .contact-form{padding:28px 22px}
+    .gallery-item.wide{grid-column:span 2}
   }
 </style>
 </head>
 <body>
 
-<nav class="nav" id="nav">
-  <div class="container nav-inner">
-    <a href="#home" class="logo"><i class="fa-solid fa-shield-halved"></i><span>Muskim <b>Bouncer</b> Service</span></a>
-    <div class="nav-links" id="navLinks">
-      <a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a>
-      <a href="#why">Why Us</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a>
-      <a href="#contact" class="nav-cta">Hire Now</a>
-    </div>
-    <button class="burger" id="burger" aria-label="Menu"><i class="fa-solid fa-bars"></i></button>
+<!-- NAVBAR -->
+<nav class="navbar">
+  <div class="nav-wrap">
+    <a href="#home" class="logo">
+      <div class="logo-icon"><i class="fas fa-hands-holding-heart"></i></div>
+      <div class="logo-text">Shabana Foundation<small>SEVA HI DHARM</small></div>
+    </a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home" onclick="closeMenu()">Home</a></li>
+      <li><a href="#about" onclick="closeMenu()">About</a></li>
+      <li><a href="#services" onclick="closeMenu()">Services</a></li>
+      <li><a href="#gallery" onclick="closeMenu()">Gallery</a></li>
+      <li><a href="#programs" onclick="closeMenu()">Programs</a></li>
+      <li><a href="#contact" onclick="closeMenu()">Contact</a></li>
+      <li><a href="#donate" class="nav-cta" onclick="closeMenu()">Donate</a></li>
+    </ul>
+    <button class="menu-toggle" onclick="toggleMenu()"><i class="fas fa-bars"></i></button>
   </div>
 </nav>
 
+<!-- HERO -->
 <header class="hero" id="home">
-  <div class="container hero-grid">
-    <div class="reveal">
-      <span class="tag"><i class="fa-solid fa-medal"></i> India's Trusted Security Partner</span>
-      <h1>Professional <em>Bouncer & Security</em> Services You Can Trust</h1>
-      <p class="lead">Highly trained professionals delivering reliable safety for events, VIPs, corporates and personal protection — available 24/7 across India.</p>
-      <div class="cta-row">
-        <a href="#contact" class="btn btn-primary"><i class="fa-solid fa-bolt"></i> Hire Now</a>
-        <a href="#contact" class="btn btn-outline"><i class="fa-regular fa-file-lines"></i> Get Quote</a>
-      </div>
-      <div class="hero-stats">
-        <div class="hero-stat"><h3>10+</h3><p>Years Experience</p></div>
-        <div class="hero-stat"><h3>500+</h3><p>Events Secured</p></div>
-        <div class="hero-stat"><h3>200+</h3><p>Trained Guards</p></div>
-        <div class="hero-stat"><h3>24/7</h3><p>Availability</p></div>
-      </div>
-    </div>
-    <div class="hero-card reveal">
-      <h4>Why Clients Choose Us</h4>
-      <div class="hero-feature"><i class="fa-solid fa-user-shield"></i><div><b>Licensed & Verified</b><span>Background-checked, certified personnel.</span></div></div>
-      <div class="hero-feature"><i class="fa-solid fa-clock"></i><div><b>Rapid Deployment</b><span>Teams ready within hours, anywhere.</span></div></div>
-      <div class="hero-feature"><i class="fa-solid fa-headset"></i><div><b>Dedicated Support</b><span>Live coordination from start to finish.</span></div></div>
-      <div class="hero-feature"><i class="fa-solid fa-handshake"></i><div><b>Transparent Pricing</b><span>No hidden costs, flexible packages.</span></div></div>
+  <div class="hero-content">
+    <span class="hero-badge"><i class="fas fa-heart"></i> &nbsp;Serving Humanity Since Inception</span>
+    <h1>Shabana Group of <span>Foundation</span><br>India</h1>
+    <p class="tagline">"Seva hi hamara dharm, manavta hi hamari pehchan"</p>
+    <p class="hero-desc">Helping people from all sections of society and improving their lives with dignity through compassion, care, and continuous support.</p>
+    <div class="hero-cta">
+      <a href="#donate" class="btn btn-primary"><i class="fas fa-hand-holding-heart"></i> Donate Now</a>
+      <a href="#contact" class="btn btn-outline"><i class="fas fa-users"></i> Join Us</a>
     </div>
   </div>
 </header>
 
-<section class="about" id="about">
-  <div class="container about-grid">
-    <div class="about-img reveal">
-      <img src="https://images.unsplash.com/photo-1582750433449-648ed127bb54?auto=format&fit=crop&w=900&q=80" alt="Security team" />
-      <div class="badge"><i class="fa-solid fa-award"></i><div><b>10+ Years</b><span>Of Trusted Service</span></div></div>
-    </div>
-    <div class="about-text reveal">
-      <span class="tag">About Us</span>
-      <h2>Discipline, Strength & Reliability — In Every Mission</h2>
-      <p>Muskim Bouncer Service is one of India's most trusted private security agencies. Built on discipline and decades of combined field experience, we deploy elite, trained personnel for events, VIPs, corporates, and private clients.</p>
-      <p>Every guard is rigorously screened, professionally trained in conflict management, first aid, and crowd control — ensuring uncompromising safety wherever you need it.</p>
-      <div class="about-points">
-        <div class="about-point"><i class="fa-solid fa-dumbbell"></i><div><b>Elite Training</b><span>Tactical & combat ready</span></div></div>
-        <div class="about-point"><i class="fa-solid fa-id-badge"></i><div><b>Licensed Staff</b><span>Verified credentials</span></div></div>
-        <div class="about-point"><i class="fa-solid fa-people-group"></i><div><b>Strong Network</b><span>Pan-India coverage</span></div></div>
-        <div class="about-point"><i class="fa-solid fa-shield"></i><div><b>Insured Service</b><span>Complete peace of mind</span></div></div>
+<!-- ABOUT -->
+<section class="section about" id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-img">
+        <img src="https://images.unsplash.com/photo-1593113616828-6f22bca04804?w=800&q=80" alt="Volunteers helping community">
+      </div>
+      <div class="about-text">
+        <span class="tag">About Us</span>
+        <h2>Building a Better Tomorrow With Dignity & Compassion</h2>
+        <p>Shabana Group of Foundation (India) is a humanitarian organization dedicated to uplifting the lives of underprivileged communities across India. We believe service to humanity is the highest form of dharma.</p>
+        <p>Our mission is simple yet powerful — help people from all sections of society and improve their lives with dignity. From feeding the hungry to empowering women and educating children, we are committed to creating lasting change.</p>
+        <div class="about-stats">
+          <div class="stat"><h3>10K+</h3><p>Lives Touched</p></div>
+          <div class="stat"><h3>500+</h3><p>Volunteers</p></div>
+          <div class="stat"><h3>50+</h3><p>Programs</p></div>
+        </div>
       </div>
     </div>
   </div>
 </section>
 
-<section id="services">
+<!-- SERVICES -->
+<section class="section services" id="services">
   <div class="container">
-    <div class="section-head reveal"><span class="tag">Our Services</span><h2>Complete Security Solutions Under One Roof</h2><p>From intimate gatherings to large-scale events and high-profile clients, we deliver tailored protection.</p></div>
+    <div class="section-title">
+      <span>What We Do</span>
+      <h2>Our Core Services</h2>
+      <div class="divider"></div>
+      <p>We work across multiple areas to ensure no one is left behind in their journey of dignity and growth.</p>
+    </div>
     <div class="services-grid">
-      <div class="service reveal"><div class="icon"><i class="fa-solid fa-calendar-check"></i></div><h3>Event Security</h3><p>Concerts, weddings, festivals — full-scale crowd & perimeter protection.</p><a href="#contact">Learn More <i class="fa-solid fa-arrow-right"></i></a></div>
-      <div class="service reveal"><div class="icon"><i class="fa-solid fa-user-tie"></i></div><h3>Personal Bodyguards</h3><p>Discreet, trained close-protection officers for individuals and families.</p><a href="#contact">Learn More <i class="fa-solid fa-arrow-right"></i></a></div>
-      <div class="service reveal"><div class="icon"><i class="fa-solid fa-crown"></i></div><h3>VIP Protection</h3><p>Executive protection for celebrities, politicians and dignitaries.</p><a href="#contact">Learn More <i class="fa-solid fa-arrow-right"></i></a></div>
-      <div class="service reveal"><div class="icon"><i class="fa-solid fa-building-shield"></i></div><h3>Corporate Security</h3><p>On-site guards, access control & surveillance for offices and factories.</p><a href="#contact">Learn More <i class="fa-solid fa-arrow-right"></i></a></div>
-      <div class="service reveal"><div class="icon"><i class="fa-solid fa-people-roof"></i></div><h3>Crowd Management</h3><p>Specialised teams to manage queues, entry/exit and large gatherings.</p><a href="#contact">Learn More <i class="fa-solid fa-arrow-right"></i></a></div>
-      <div class="service reveal"><div class="icon"><i class="fa-solid fa-truck-fast"></i></div><h3>Cash & Asset Escort</h3><p>Armed and unarmed escorts for cash and high-value asset transit.</p><a href="#contact">Learn More <i class="fa-solid fa-arrow-right"></i></a></div>
+      <div class="service-card"><div class="service-icon"><i class="fas fa-utensils"></i></div><h3>Food for the Needy</h3><p>Bhukon ko bhojan — providing daily meals and food packages to those facing hunger and poverty.</p></div>
+      <div class="service-card"><div class="service-icon"><i class="fas fa-graduation-cap"></i></div><h3>Education & Scholarships</h3><p>Empowering children with quality education and supporting deserving students with scholarships.</p></div>
+      <div class="service-card"><div class="service-icon"><i class="fas fa-briefcase"></i></div><h3>Employment & Skill Training</h3><p>Skill development programs to help youth and adults secure stable employment and livelihoods.</p></div>
+      <div class="service-card"><div class="service-icon"><i class="fas fa-venus"></i></div><h3>Women Empowerment</h3><p>Supporting women through education, vocational training, and economic independence initiatives.</p></div>
+      <div class="service-card"><div class="service-icon"><i class="fas fa-stethoscope"></i></div><h3>Health Camps & Medical Support</h3><p>Free medical camps, health checkups, and assistance for those who cannot afford treatment.</p></div>
+      <div class="service-card"><div class="service-icon"><i class="fas fa-house-flood-water"></i></div><h3>Disaster Relief & Rehabilitation</h3><p>Rapid response and rehabilitation support during natural disasters and emergencies.</p></div>
     </div>
   </div>
 </section>
 
-<section class="why" id="why">
+<!-- GALLERY -->
+<section class="section gallery" id="gallery">
   <div class="container">
-    <div class="section-head reveal"><span class="tag">Why Choose Us</span><h2>Built on Trust, Powered by Professionals</h2><p>Five reasons clients across India choose Muskim Bouncer Service.</p></div>
-    <div class="why-grid">
-      <div class="why-card reveal"><i class="fa-solid fa-graduation-cap"></i><h4>Trained Professionals</h4><p>Certified, drilled & combat-ready</p></div>
-      <div class="why-card reveal"><i class="fa-solid fa-clock-rotate-left"></i><h4>24/7 Availability</h4><p>Round-the-clock service</p></div>
-      <div class="why-card reveal"><i class="fa-solid fa-bolt-lightning"></i><h4>Fast Response</h4><p>Deployment in under 2 hours</p></div>
-      <div class="why-card reveal"><i class="fa-solid fa-handshake-angle"></i><h4>Trusted Service</h4><p>500+ satisfied clients</p></div>
-      <div class="why-card reveal"><i class="fa-solid fa-tags"></i><h4>Affordable Pricing</h4><p>Flexible custom packages</p></div>
+    <div class="section-title">
+      <span>Our Impact</span>
+      <h2>Moments That Matter</h2>
+      <div class="divider"></div>
+      <p>A glimpse into our work — touching lives, building communities and spreading hope.</p>
     </div>
-  </div>
-</section>
-
-<section id="gallery">
-  <div class="container">
-    <div class="section-head reveal"><span class="tag">Gallery</span><h2>Our Team in Action</h2><p>A glimpse of our personnel safeguarding events and VIPs across India.</p></div>
     <div class="gallery-grid">
-      <div class="g-item tall reveal"><img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=800&q=80" alt="Bouncer team"><span class="label">Event Security</span></div>
-      <div class="g-item reveal"><img src="https://images.unsplash.com/photo-1588421357574-87938a86fa28?auto=format&fit=crop&w=800&q=80" alt="Bodyguard"><span class="label">Bodyguard</span></div>
-      <div class="g-item wide reveal"><img src="https://images.unsplash.com/photo-1577962917302-cd874c4e31d2?auto=format&fit=crop&w=1000&q=80" alt="VIP protection"><span class="label">VIP Protection</span></div>
-      <div class="g-item reveal"><img src="https://images.unsplash.com/photo-1605723517503-3cadb5818a0c?auto=format&fit=crop&w=800&q=80" alt="Crowd"><span class="label">Crowd Control</span></div>
-      <div class="g-item wide reveal"><img src="https://images.unsplash.com/photo-1573497019418-b400bb3ab074?auto=format&fit=crop&w=1000&q=80" alt="Corporate"><span class="label">Corporate Guard</span></div>
-      <div class="g-item tall reveal"><img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?auto=format&fit=crop&w=800&q=80" alt="Training"><span class="label">Training Drills</span></div>
-      <div class="g-item reveal"><img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=800&q=80" alt="Female guard"><span class="label">Female Guards</span></div>
+      <div class="gallery-item tall"><img src="https://images.unsplash.com/photo-1593113646773-028c64a8f1b8?w=600&q=80" alt="Food distribution"><span class="label">Food Distribution</span></div>
+      <div class="gallery-item"><img src="https://images.unsplash.com/photo-1497486751825-1233686d5d80?w=600&q=80" alt="Education"><span class="label">Education Program</span></div>
+      <div class="gallery-item"><img src="https://images.unsplash.com/photo-1532629345422-7515f3d16bb6?w=600&q=80" alt="Children"><span class="label">Children Welfare</span></div>
+      <div class="gallery-item wide"><img src="https://images.unsplash.com/photo-1469571486292-0ba58a3f068b?w=800&q=80" alt="Community"><span class="label">Community Service</span></div>
+      <div class="gallery-item"><img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=600&q=80" alt="Health camp"><span class="label">Medical Camp</span></div>
+      <div class="gallery-item"><img src="https://images.unsplash.com/photo-1607619056574-7b8d3ee536b2?w=600&q=80" alt="Women"><span class="label">Women Empowerment</span></div>
+      <div class="gallery-item"><img src="https://images.unsplash.com/photo-1593113598332-cd288d649433?w=600&q=80" alt="Helping hands"><span class="label">Helping Hands</span></div>
     </div>
   </div>
 </section>
 
-<section class="testimonials" id="testimonials">
+<!-- PROGRAMS -->
+<section class="section programs" id="programs">
   <div class="container">
-    <div class="section-head reveal"><span class="tag">Testimonials</span><h2>What Our Clients Say</h2><p>Real feedback from clients we've protected across India.</p></div>
-    <div class="t-grid">
-      <div class="t-card reveal"><span class="quote">"</span><div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div><p>"Muskim's team handled our wedding of 1500+ guests flawlessly. Disciplined, polite and incredibly professional."</p><div class="t-author"><div class="avatar">RA</div><div><b>Rohit Aggarwal</b><span>Wedding Client, Delhi</span></div></div></div>
-      <div class="t-card reveal"><span class="quote">"</span><div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div><p>"We hired them for our annual corporate event in Mumbai. Crowd management was top-notch and guards always alert."</p><div class="t-author"><div class="avatar">PS</div><div><b>Priya Sharma</b><span>HR Director, TechCorp</span></div></div></div>
-      <div class="t-card reveal"><span class="quote">"</span><div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div><p>"Personal bodyguard service was discreet and professional. I felt completely safe during my entire India tour."</p><div class="t-author"><div class="avatar">AK</div><div><b>Arjun Kapoor</b><span>Business Executive</span></div></div></div>
+    <div class="section-title">
+      <span>Our Programs</span>
+      <h2>Initiatives That Create Change</h2>
+      <div class="divider"></div>
+      <p>Long-term programs designed to bring sustainable transformation in communities.</p>
+    </div>
+    <div class="programs-grid">
+      <div class="program-card"><div class="program-num">01</div><h3><i class="fas fa-book-open"></i> Education for All</h3><p>Free schooling, study materials, and scholarships for children from underprivileged families. We believe education is the strongest pillar of change.</p></div>
+      <div class="program-card"><div class="program-num">02</div><h3><i class="fas fa-tools"></i> Employment Generation</h3><p>Skill development workshops, vocational training, and placement support to help youth and adults achieve financial independence.</p></div>
+      <div class="program-card"><div class="program-num">03</div><h3><i class="fas fa-female"></i> Women Empowerment</h3><p>Tailoring centers, self-help groups, awareness programs and entrepreneurship support to make women self-reliant and confident.</p></div>
     </div>
   </div>
 </section>
 
-<section id="contact">
+<!-- DONATE -->
+<section class="section donate" id="donate">
   <div class="container">
-    <div class="section-head reveal"><span class="tag">Get In Touch</span><h2>Hire Trusted Security Today</h2><p>Tell us about your requirement — our team responds within 30 minutes.</p></div>
+    <div class="donate-icon"><i class="fas fa-hand-holding-heart"></i></div>
+    <h2>Be the Reason Someone Smiles Today</h2>
+    <p class="quote">"Aapka chhota sa sahyog kisi ki zindagi badal sakta hai"</p>
+    <p>Your contribution — no matter how small — has the power to change lives. Join us in our mission to serve humanity with dignity, love, and care.</p>
+    <div class="donate-cta">
+      <a href="#contact" class="btn btn-primary"><i class="fas fa-heart"></i> Donate Now</a>
+      <a href="#contact" class="btn btn-outline"><i class="fas fa-handshake"></i> Become a Volunteer</a>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="section contact" id="contact">
+  <div class="container">
+    <div class="section-title">
+      <span>Get in Touch</span>
+      <h2>Contact Us</h2>
+      <div class="divider"></div>
+      <p>Have questions or want to support our mission? We'd love to hear from you.</p>
+    </div>
     <div class="contact-grid">
-      <div class="contact-info reveal">
-        <h3>Contact Information</h3>
-        <p>Reach out anytime — we're available 24/7 across India.</p>
-        <div class="info-row"><i class="fa-solid fa-phone"></i><div><b>Phone</b><span>+91 98765 43210</span></div></div>
-        <div class="info-row"><i class="fa-solid fa-envelope"></i><div><b>Email</b><span>info@muskimbouncer.in</span></div></div>
-        <div class="info-row"><i class="fa-solid fa-location-dot"></i><div><b>Head Office</b><span>123 Security Plaza, Connaught Place, New Delhi, India</span></div></div>
-        <div class="info-row"><i class="fa-solid fa-clock"></i><div><b>Working Hours</b><span>24 Hours / 7 Days</span></div></div>
-        <a href="https://wa.me/919876543210" class="whatsapp-btn" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i> Chat on WhatsApp</a>
+      <div class="contact-info">
+        <h3>Reach Out to Us</h3>
+        <p>We are always here to listen, help and welcome you to our family of changemakers.</p>
+        <div class="contact-item">
+          <i class="fas fa-phone"></i>
+          <div><h4>Call Us</h4><p><a href="tel:+918417992728">+91 8417992728</a><br><a href="tel:+917565089144">+91 7565089144</a></p></div>
+        </div>
+        <div class="contact-item">
+          <i class="fas fa-location-dot"></i>
+          <div><h4>Our Address</h4><p>76, Talaiya Sahab Jaad Gaan,<br>Farrukhabad, Uttar Pradesh - 209625</p></div>
+        </div>
+        <div class="contact-item">
+          <i class="fas fa-envelope"></i>
+          <div><h4>Email</h4><p>info@shabanafoundation.org</p></div>
+        </div>
+        <div class="contact-item">
+          <i class="fas fa-clock"></i>
+          <div><h4>Working Hours</h4><p>Mon - Sat: 9:00 AM - 6:00 PM</p></div>
+        </div>
       </div>
-      <form class="contact-form reveal" onsubmit="event.preventDefault();alert('Thank you! We will contact you within 30 minutes.');this.reset();">
-        <h3>Request a Quote</h3>
-        <p>Fill out the form and our team will get back to you shortly.</p>
-        <div class="field"><label>Full Name</label><input type="text" required placeholder="John Doe"></div>
-        <div class="field"><label>Phone Number</label><input type="tel" required placeholder="+91 98765 43210"></div>
-        <div class="field"><label>Your Message</label><textarea required placeholder="Tell us about your security requirement..."></textarea></div>
-        <button type="submit" class="submit">Send Message <i class="fa-solid fa-paper-plane"></i></button>
+      <form class="contact-form" onsubmit="handleSubmit(event)">
+        <div class="form-group"><label>Your Name</label><input type="text" required placeholder="Enter your full name"></div>
+        <div class="form-group"><label>Email Address</label><input type="email" required placeholder="you@example.com"></div>
+        <div class="form-group"><label>Phone (Optional)</label><input type="tel" placeholder="+91 XXXXXXXXXX"></div>
+        <div class="form-group"><label>Your Message</label><textarea required placeholder="Tell us how you'd like to help or what you'd like to know..."></textarea></div>
+        <button type="submit" class="btn btn-primary"><i class="fas fa-paper-plane"></i> Send Message</button>
       </form>
     </div>
   </div>
 </section>
 
-<footer>
+<!-- FOOTER -->
+<footer class="footer">
   <div class="container">
-    <div class="f-grid">
-      <div class="f-col">
-        <div class="f-brand"><i class="fa-solid fa-shield-halved"></i> Muskim Bouncer Service</div>
-        <p>India's most trusted security agency providing trained bouncers, bodyguards and corporate guards across the nation.</p>
-        <div class="socials">
-          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
-          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
-          <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
-          <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <a href="#home" class="logo">
+          <div class="logo-icon"><i class="fas fa-hands-holding-heart"></i></div>
+          <div class="logo-text">Shabana Foundation<small>SEVA HI DHARM</small></div>
+        </a>
+        <p>Shabana Group of Foundation (India) is dedicated to serving humanity through compassion, dignity and continuous support across communities.</p>
+        <div class="social-links">
+          <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+          <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+          <a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
         </div>
       </div>
-      <div class="f-col"><h4>Quick Links</h4><ul><li><a href="#home">Home</a></li><li><a href="#about">About</a></li><li><a href="#services">Services</a></li><li><a href="#gallery">Gallery</a></li><li><a href="#contact">Contact</a></li></ul></div>
-      <div class="f-col"><h4>Services</h4><ul><li><a href="#services">Event Security</a></li><li><a href="#services">Personal Bodyguards</a></li><li><a href="#services">VIP Protection</a></li><li><a href="#services">Corporate Security</a></li><li><a href="#services">Crowd Management</a></li></ul></div>
-      <div class="f-col"><h4>Contact</h4><ul>
-        <li><i class="fa-solid fa-phone" style="color:var(--gold);margin-right:8px"></i> +91 98765 43210</li>
-        <li><i class="fa-solid fa-envelope" style="color:var(--gold);margin-right:8px"></i> info@muskimbouncer.in</li>
-        <li><i class="fa-solid fa-location-dot" style="color:var(--gold);margin-right:8px"></i> Connaught Place, New Delhi</li>
-        <li><i class="fa-brands fa-whatsapp" style="color:var(--gold);margin-right:8px"></i> WhatsApp 24/7</li>
-      </ul></div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <a href="#home">Home</a>
+        <a href="#about">About Us</a>
+        <a href="#services">Services</a>
+        <a href="#programs">Programs</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="footer-col">
+        <h4>Our Work</h4>
+        <a href="#services">Food Distribution</a>
+        <a href="#services">Education</a>
+        <a href="#services">Healthcare</a>
+        <a href="#services">Women Empowerment</a>
+        <a href="#services">Disaster Relief</a>
+      </div>
+      <div class="footer-col">
+        <h4>Contact Info</h4>
+        <p><i class="fas fa-phone" style="color:var(--gold)"></i> +91 8417992728</p>
+        <p><i class="fas fa-phone" style="color:var(--gold)"></i> +91 7565089144</p>
+        <p><i class="fas fa-location-dot" style="color:var(--gold)"></i> Farrukhabad, Uttar Pradesh - 209625</p>
+      </div>
     </div>
-    <div class="f-bottom">© 2025 <b>Muskim Bouncer Service</b>. All Rights Reserved. Designed with discipline & strength.</div>
+    <div class="footer-bottom">
+      © 2025 <span>Shabana Group of Foundation (India)</span>. All Rights Reserved. | Made with <i class="fas fa-heart" style="color:var(--gold)"></i> for Humanity
+    </div>
   </div>
 </footer>
 
 <script>
-  const nav=document.getElementById('nav');
-  window.addEventListener('scroll',()=>nav.classList.toggle('scrolled',window.scrollY>20));
-  const burger=document.getElementById('burger'),links=document.getElementById('navLinks');
-  burger.addEventListener('click',()=>links.classList.toggle('open'));
-  links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>links.classList.remove('open')));
-  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
-  document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+  const nav = document.querySelector('.navbar');
+  const navLinks = document.getElementById('navLinks');
+  function toggleMenu(){ navLinks.classList.toggle('active'); }
+  function closeMenu(){ navLinks.classList.remove('active'); }
+  window.addEventListener('scroll',()=>{
+    if(window.scrollY>50){ nav.style.boxShadow='0 4px 20px rgba(0,0,0,.08)'; }
+    else { nav.style.boxShadow='0 2px 12px rgba(0,0,0,.06)'; }
+  });
+  function handleSubmit(e){
+    e.preventDefault();
+    alert('Thank you for reaching out! We will get back to you soon. 🙏');
+    e.target.reset();
+  }
 </script>
-
-<div class="float-actions">
-  <a href="https://wa.me/919876543210?text=Hi%20Muskim%20Bouncer%20Service%2C%20I%20need%20security%20services." target="_blank" rel="noopener" class="float-btn wa" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i><span class="tip">Chat on WhatsApp</span></a>
-  <a href="tel:+919876543210" class="float-btn call" aria-label="Call Now"><i class="fa-solid fa-phone"></i><span class="tip">Call Now</span></a>
-</div>
-
 </body>
 </html>
