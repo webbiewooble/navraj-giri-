@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Lawion & Partners — Justice. Integrity. Results.</title>
+<meta name="description" content="Lawion & Partners is a premier law firm delivering trusted counsel across corporate, family, criminal, real estate, employment, and civil litigation matters." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<style>
+  :root{
+    --warm-white:#FAFAF8;
+    --pearl:#F2F0EB;
+    --gold:#C9A84C;
+    --gold-dark:#a88a36;
+    --slate:#1A1A2E;
+    --border:#E8E5DF;
+    --muted:#5b5b6b;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth;scroll-padding-top:80px}
+  body{font-family:'Inter',sans-serif;background:var(--warm-white);color:var(--slate);line-height:1.6;-webkit-font-smoothing:antialiased}
+  h1,h2,h3,h4{font-family:'Playfair Display',serif;font-weight:600;color:var(--slate);line-height:1.2}
+  a{color:inherit;text-decoration:none}
+  img{max-width:100%;display:block}
+  .container{max-width:1200px;margin:0 auto;padding:0 24px}
+  section{padding:100px 0}
+  .section-title{font-size:2.5rem;text-align:center;margin-bottom:16px}
+  .section-sub{text-align:center;color:var(--muted);max-width:600px;margin:0 auto 60px;font-size:1.05rem}
+  .gold-line{width:60px;height:3px;background:var(--gold);margin:0 auto 24px;border-radius:2px}
+
+  /* Buttons */
+  .btn{display:inline-flex;align-items:center;gap:8px;padding:14px 30px;font-family:'Inter',sans-serif;font-weight:500;font-size:.95rem;border-radius:2px;cursor:pointer;transition:all .3s ease;border:1.5px solid transparent;letter-spacing:.3px}
+  .btn-gold{background:var(--gold);color:#fff;border-color:var(--gold)}
+  .btn-gold:hover{background:var(--gold-dark);border-color:var(--gold-dark);transform:translateY(-2px);box-shadow:0 8px 20px rgba(201,168,76,.3)}
+  .btn-outline{background:transparent;color:var(--slate);border-color:var(--slate)}
+  .btn-outline:hover{background:var(--slate);color:#fff}
+
+  /* Navbar */
+  .navbar{position:fixed;top:0;left:0;right:0;background:rgba(250,250,248,.95);backdrop-filter:blur(10px);z-index:1000;border-bottom:1px solid var(--border);transition:all .3s}
+  .nav-inner{display:flex;justify-content:space-between;align-items:center;padding:18px 24px;max-width:1200px;margin:0 auto}
+  .logo{font-family:'Playfair Display',serif;font-size:1.6rem;font-weight:700;letter-spacing:.5px}
+  .logo span{color:var(--gold)}
+  .nav-links{display:flex;gap:36px;list-style:none}
+  .nav-links a{position:relative;font-size:.92rem;font-weight:500;padding:6px 0;transition:color .3s}
+  .nav-links a::after{content:'';position:absolute;left:0;bottom:0;width:0;height:2px;background:var(--gold);transition:width .3s ease}
+  .nav-links a:hover{color:var(--gold)}
+  .nav-links a:hover::after{width:100%}
+  .hamburger{display:none;background:none;border:none;font-size:1.5rem;color:var(--slate);cursor:pointer}
+
+  /* Hero */
+  .hero{background:linear-gradient(180deg,var(--pearl) 0%, var(--warm-white) 100%);padding:180px 0 120px;text-align:center;position:relative;overflow:hidden}
+  .hero::before{content:'';position:absolute;top:20%;left:-10%;width:400px;height:400px;background:radial-gradient(circle,rgba(201,168,76,.08),transparent 70%);border-radius:50%}
+  .hero::after{content:'';position:absolute;bottom:10%;right:-10%;width:500px;height:500px;background:radial-gradient(circle,rgba(201,168,76,.06),transparent 70%);border-radius:50%}
+  .hero-content{position:relative;z-index:1;max-width:850px;margin:0 auto;padding:0 24px}
+  .hero-eyebrow{display:inline-block;font-size:.85rem;letter-spacing:3px;text-transform:uppercase;color:var(--gold);margin-bottom:24px;font-weight:500}
+  .hero h1{font-size:clamp(2.5rem,6vw,4.8rem);margin-bottom:24px;letter-spacing:-.5px}
+  .hero p{font-size:1.15rem;color:var(--muted);max-width:600px;margin:0 auto 40px}
+  .hero-ctas{display:flex;gap:16px;justify-content:center;flex-wrap:wrap}
+
+  /* Stats */
+  .stats{background:var(--pearl);padding:70px 0;border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
+  .stats-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;text-align:center}
+  .stat-num{font-family:'Playfair Display',serif;font-size:3.5rem;font-weight:700;color:var(--gold);line-height:1}
+  .stat-label{margin-top:12px;color:var(--slate);font-weight:500;letter-spacing:.5px;font-size:.95rem;text-transform:uppercase}
+
+  /* About */
+  .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center}
+  .about-text .eyebrow{color:var(--gold);font-size:.85rem;letter-spacing:3px;text-transform:uppercase;font-weight:500;margin-bottom:16px;display:block}
+  .about-text h2{font-size:2.5rem;margin-bottom:24px;line-height:1.15}
+  .about-text p{color:var(--muted);margin-bottom:18px;font-size:1.03rem}
+  .about-image{position:relative;aspect-ratio:4/5;background:linear-gradient(135deg,#d4cfc4,#bdb6a8);border:1px solid var(--border);display:flex;align-items:center;justify-content:center;color:#8a8576;font-family:'Playfair Display',serif;font-size:1.1rem}
+  .about-image::before{content:'';position:absolute;inset:-18px -18px 18px 18px;border:2px solid var(--gold);z-index:-1}
+  .about-image i{font-size:4rem;opacity:.4}
+
+  /* Practice */
+  .practice{background:var(--warm-white)}
+  .cards-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:30px}
+  .card{background:#fff;border:1px solid var(--border);padding:40px 32px;transition:all .35s ease;position:relative;overflow:hidden}
+  .card::before{content:'';position:absolute;top:0;left:0;width:100%;height:3px;background:var(--gold);transform:scaleX(0);transform-origin:left;transition:transform .4s ease}
+  .card:hover{transform:translateY(-8px);box-shadow:0 20px 40px rgba(26,26,46,.08);border-color:transparent}
+  .card:hover::before{transform:scaleX(1)}
+  .card-icon{width:60px;height:60px;display:flex;align-items:center;justify-content:center;background:rgba(201,168,76,.1);color:var(--gold);font-size:1.5rem;margin-bottom:24px;border-radius:2px}
+  .card h3{font-size:1.35rem;margin-bottom:12px}
+  .card p{color:var(--muted);font-size:.95rem}
+
+  /* Team */
+  .team{background:var(--pearl)}
+  .team-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:40px}
+  .team-card{background:#fff;text-align:center;padding:50px 30px;border:1px solid var(--border);transition:all .35s ease}
+  .team-card:hover{transform:translateY(-6px);box-shadow:0 20px 40px rgba(26,26,46,.08)}
+  .team-photo{width:160px;height:160px;border-radius:50%;margin:0 auto 24px;background:linear-gradient(135deg,#d4cfc4,#bdb6a8);display:flex;align-items:center;justify-content:center;border:3px solid var(--gold);color:#fff;font-size:3rem}
+  .team-card h3{font-size:1.3rem;margin-bottom:6px}
+  .team-title{color:var(--gold);font-size:.85rem;letter-spacing:2px;text-transform:uppercase;font-weight:500;margin-bottom:16px}
+  .team-bio{color:var(--muted);font-size:.93rem}
+
+  /* Testimonials */
+  .testimonials{background:var(--pearl)}
+  .test-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:30px}
+  .test-card{background:#fff;padding:40px 32px;border:1px solid var(--border);position:relative}
+  .test-quote{font-family:'Playfair Display',serif;color:var(--gold);font-size:4rem;line-height:1;position:absolute;top:20px;left:24px;opacity:.4}
+  .test-text{color:var(--slate);font-size:1rem;margin:30px 0 24px;font-style:italic;line-height:1.7;position:relative;z-index:1}
+  .test-author{font-weight:600;color:var(--slate)}
+  .test-role{color:var(--muted);font-size:.85rem;margin-top:4px}
+
+  /* Contact */
+  .contact-grid{display:grid;grid-template-columns:1fr 1.2fr;gap:60px;align-items:start}
+  .contact-info h3{font-size:1.8rem;margin-bottom:24px}
+  .contact-info > p{color:var(--muted);margin-bottom:36px}
+  .info-item{display:flex;gap:18px;margin-bottom:28px;align-items:flex-start}
+  .info-item i{color:var(--gold);font-size:1.2rem;width:42px;height:42px;background:rgba(201,168,76,.1);display:flex;align-items:center;justify-content:center;flex-shrink:0}
+  .info-item h4{font-family:'Inter',sans-serif;font-size:.95rem;margin-bottom:4px}
+  .info-item p{color:var(--muted);font-size:.93rem}
+  .contact-form{background:#fff;padding:40px;border:1px solid var(--border)}
+  .form-row{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-bottom:18px}
+  .form-group{margin-bottom:18px}
+  .form-group label{display:block;font-size:.85rem;font-weight:500;margin-bottom:8px;letter-spacing:.5px;text-transform:uppercase;color:var(--slate)}
+  .form-group input, .form-group textarea{width:100%;padding:14px 16px;border:1px solid var(--border);background:var(--warm-white);font-family:'Inter',sans-serif;font-size:.95rem;color:var(--slate);transition:border-color .3s;border-radius:2px}
+  .form-group input:focus, .form-group textarea:focus{outline:none;border-color:var(--gold)}
+  .form-group textarea{resize:vertical;min-height:130px}
+
+  /* Footer */
+  footer{background:var(--slate);color:#bcbcc7;padding:70px 0 30px}
+  .footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:60px;margin-bottom:50px}
+  footer .logo{color:#fff;margin-bottom:16px;display:inline-block}
+  .footer-about p{font-size:.93rem;max-width:380px;line-height:1.7}
+  .footer-col h4{color:#fff;font-family:'Inter',sans-serif;font-size:1rem;margin-bottom:20px;letter-spacing:.5px}
+  .footer-col ul{list-style:none}
+  .footer-col li{margin-bottom:10px}
+  .footer-col a{font-size:.92rem;transition:color .3s}
+  .footer-col a:hover{color:var(--gold)}
+  .footer-bottom{border-top:1px solid rgba(255,255,255,.1);padding-top:30px;text-align:center;font-size:.88rem}
+  .socials{display:flex;gap:14px;margin-top:20px}
+  .socials a{width:38px;height:38px;border:1px solid rgba(255,255,255,.15);display:flex;align-items:center;justify-content:center;transition:all .3s;border-radius:50%}
+  .socials a:hover{background:var(--gold);border-color:var(--gold);color:#fff}
+
+  /* Fade-in */
+  .fade-in{opacity:0;transform:translateY(30px);transition:opacity .8s ease, transform .8s ease}
+  .fade-in.visible{opacity:1;transform:translateY(0)}
+
+  /* Responsive */
+  @media (max-width:900px){
+    .about-grid,.contact-grid{grid-template-columns:1fr;gap:50px}
+    .cards-grid,.team-grid,.test-grid{grid-template-columns:repeat(2,1fr)}
+    .footer-grid{grid-template-columns:1fr 1fr;gap:40px}
+    .stats-grid{gap:20px}
+    .stat-num{font-size:2.5rem}
+  }
+  @media (max-width:640px){
+    section{padding:70px 0}
+    .nav-links{position:fixed;top:68px;left:0;right:0;background:var(--warm-white);flex-direction:column;padding:30px;gap:20px;border-bottom:1px solid var(--border);transform:translateY(-150%);transition:transform .35s ease;z-index:999}
+    .nav-links.open{transform:translateY(0)}
+    .hamburger{display:block}
+    .cards-grid,.team-grid,.test-grid,.stats-grid,.form-row,.footer-grid{grid-template-columns:1fr}
+    .hero{padding:140px 0 80px}
+    .hero-ctas{flex-direction:column;align-items:stretch}
+    .btn{justify-content:center}
+    .contact-form{padding:28px}
+    .section-title{font-size:2rem}
+  }
+</style>
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="nav-inner">
+    <a href="#home" class="logo">Lawion <span>&</span> Partners</a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#practice">Practice Areas</a></li>
+      <li><a href="#team">Our Team</a></li>
+      <li><a href="#testimonials">Testimonials</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Menu"><i class="fas fa-bars"></i></button>
+  </div>
+</nav>
+
+<header class="hero" id="home">
+  <div class="hero-content fade-in">
+    <span class="hero-eyebrow">Established 2004 — Counsel You Can Trust</span>
+    <h1>Justice. Integrity. Results.</h1>
+    <p>For more than two decades, Lawion & Partners has championed clients through life's most consequential legal moments — with discretion, precision, and unwavering resolve.</p>
+    <div class="hero-ctas">
+      <a href="#contact" class="btn btn-gold">Book a Consultation <i class="fas fa-arrow-right"></i></a>
+      <a href="#about" class="btn btn-outline">Learn More</a>
+    </div>
+  </div>
+</header>
+
+<section class="stats" style="padding:70px 0">
+  <div class="container">
+    <div class="stats-grid fade-in">
+      <div><div class="stat-num">20+</div><div class="stat-label">Years Experience</div></div>
+      <div><div class="stat-num">500+</div><div class="stat-label">Cases Won</div></div>
+      <div><div class="stat-num">98%</div><div class="stat-label">Client Satisfaction</div></div>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-text fade-in">
+        <span class="eyebrow">About the Firm</span>
+        <h2>A Legacy of Principled Advocacy</h2>
+        <p>Founded on the conviction that every client deserves rigorous representation, Lawion & Partners has grown into a trusted name across corporate boardrooms, courtrooms, and private negotiations alike.</p>
+        <p>Our attorneys bring decades of collective experience to each matter we accept. We approach every case with strategic foresight, meticulous preparation, and the kind of personal attention that distinguishes a true partner from a mere counselor.</p>
+        <p>From multinational disputes to deeply personal family matters, our work is guided by three enduring principles — justice, integrity, and measurable results.</p>
+        <a href="#contact" class="btn btn-gold" style="margin-top:16px">Schedule a Meeting</a>
+      </div>
+      <div class="about-image fade-in" aria-label="Firm office">
+        <i class="fas fa-balance-scale"></i>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="practice" class="practice">
+  <div class="container">
+    <div class="fade-in">
+      <div class="gold-line"></div>
+      <h2 class="section-title">Practice Areas</h2>
+      <p class="section-sub">Comprehensive counsel across the disciplines that matter most to our clients.</p>
+    </div>
+    <div class="cards-grid">
+      <div class="card fade-in"><div class="card-icon"><i class="fas fa-building"></i></div><h3>Corporate Law</h3><p>Mergers, acquisitions, governance, and strategic advisory for businesses at every stage of growth.</p></div>
+      <div class="card fade-in"><div class="card-icon"><i class="fas fa-heart"></i></div><h3>Family Law</h3><p>Compassionate guidance through divorce, custody, adoption, and the delicate matters that shape lives.</p></div>
+      <div class="card fade-in"><div class="card-icon"><i class="fas fa-gavel"></i></div><h3>Criminal Defense</h3><p>Robust defense built on thorough investigation, courtroom experience, and an unwavering commitment to your rights.</p></div>
+      <div class="card fade-in"><div class="card-icon"><i class="fas fa-home"></i></div><h3>Real Estate</h3><p>Transactions, zoning, leases, and development — protecting your property interests with precision.</p></div>
+      <div class="card fade-in"><div class="card-icon"><i class="fas fa-briefcase"></i></div><h3>Employment Law</h3><p>Counsel for employers and employees on contracts, disputes, compliance, and workplace investigations.</p></div>
+      <div class="card fade-in"><div class="card-icon"><i class="fas fa-balance-scale-right"></i></div><h3>Civil Litigation</h3><p>Strategic representation in commercial disputes, contract claims, and complex multi-party proceedings.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="team" class="team">
+  <div class="container">
+    <div class="fade-in">
+      <div class="gold-line"></div>
+      <h2 class="section-title">Meet Our Partners</h2>
+      <p class="section-sub">Seasoned advocates dedicated to delivering exceptional outcomes for every client.</p>
+    </div>
+    <div class="team-grid">
+      <div class="team-card fade-in"><div class="team-photo"><i class="fas fa-user"></i></div><h3>Eleanor Lawion</h3><div class="team-title">Founding Partner</div><p class="team-bio">A leading voice in corporate law with twenty-five years of experience guiding Fortune 500 boards and emerging enterprises alike.</p></div>
+      <div class="team-card fade-in"><div class="team-photo"><i class="fas fa-user"></i></div><h3>Marcus Reyes</h3><div class="team-title">Senior Partner</div><p class="team-bio">A trial attorney renowned for his command of complex civil litigation and his record of landmark verdicts in commercial disputes.</p></div>
+      <div class="team-card fade-in"><div class="team-photo"><i class="fas fa-user"></i></div><h3>Sophia Bennett</h3><div class="team-title">Partner — Family Law</div><p class="team-bio">Devoted to advocating for families through life's most personal challenges with clarity, empathy, and steadfast resolve.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="testimonials" class="testimonials">
+  <div class="container">
+    <div class="fade-in">
+      <div class="gold-line"></div>
+      <h2 class="section-title">What Our Clients Say</h2>
+      <p class="section-sub">Trusted by individuals, families, and organizations across industries.</p>
+    </div>
+    <div class="test-grid">
+      <div class="test-card fade-in"><div class="test-quote">&ldquo;</div><p class="test-text">Lawion & Partners guided our company through a complex acquisition with extraordinary skill. Their counsel was clear, decisive, and consistently a step ahead.</p><div class="test-author">James Holloway</div><div class="test-role">CEO, Holloway Industries</div></div>
+      <div class="test-card fade-in"><div class="test-quote">&ldquo;</div><p class="test-text">During the most difficult chapter of my life, Sophia treated me with respect and fought for what mattered most. I cannot recommend this firm highly enough.</p><div class="test-author">Amelia Carter</div><div class="test-role">Private Client</div></div>
+      <div class="test-card fade-in"><div class="test-quote">&ldquo;</div><p class="test-text">Marcus's command of the courtroom is unmatched. He turned what felt impossible into a complete victory. Truly exceptional representation.</p><div class="test-author">Daniel Whitfield</div><div class="test-role">Managing Director</div></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="container">
+    <div class="contact-grid">
+      <div class="contact-info fade-in">
+        <span style="color:var(--gold);font-size:.85rem;letter-spacing:3px;text-transform:uppercase;font-weight:500">Get in Touch</span>
+        <h3 style="margin-top:12px">Schedule Your Consultation</h3>
+        <p>We welcome the opportunity to discuss how our firm can serve you. Reach out to arrange a confidential conversation with one of our partners.</p>
+        <div class="info-item"><i class="fas fa-map-marker-alt"></i><div><h4>Office</h4><p>1450 Madison Avenue, Suite 2200<br>New York, NY 10022</p></div></div>
+        <div class="info-item"><i class="fas fa-phone"></i><div><h4>Phone</h4><p>+1 (212) 555-0188</p></div></div>
+        <div class="info-item"><i class="fas fa-envelope"></i><div><h4>Email</h4><p>inquiries@lawionpartners.com</p></div></div>
+        <div class="info-item"><i class="fas fa-clock"></i><div><h4>Hours</h4><p>Monday — Friday, 8:30 AM – 6:00 PM</p></div></div>
+      </div>
+      <form class="contact-form fade-in" onsubmit="event.preventDefault();this.reset();alert('Thank you. A member of our team will be in touch shortly.');">
+        <div class="form-row">
+          <div class="form-group"><label for="name">Name</label><input type="text" id="name" required></div>
+          <div class="form-group"><label for="email">Email</label><input type="email" id="email" required></div>
+        </div>
+        <div class="form-group"><label for="subject">Subject</label><input type="text" id="subject" required></div>
+        <div class="form-group"><label for="message">Message</label><textarea id="message" required></textarea></div>
+        <button type="submit" class="btn btn-gold" style="width:100%;justify-content:center">Submit Inquiry <i class="fas fa-paper-plane"></i></button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-about">
+        <a href="#home" class="logo">Lawion <span style="color:var(--gold)">&</span> Partners</a>
+        <p>Principled counsel and powerful advocacy since 2004. Serving clients across corporate, civil, criminal, and personal legal matters.</p>
+        <div class="socials">
+          <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+          <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#practice">Practice Areas</a></li>
+          <li><a href="#team">Our Team</a></li>
+          <li><a href="#testimonials">Testimonials</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li>1450 Madison Avenue</li>
+          <li>New York, NY 10022</li>
+          <li>+1 (212) 555-0188</li>
+          <li>inquiries@lawionpartners.com</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">© 2026 Lawion & Partners. All rights reserved. | Attorney Advertising.</div>
+  </div>
+</footer>
+
+<script>
+  // Hamburger
+  const hamburger = document.getElementById('hamburger');
+  const navLinks = document.getElementById('navLinks');
+  hamburger.addEventListener('click', () => navLinks.classList.toggle('open'));
+  navLinks.querySelectorAll('a').forEach(a => a.addEventListener('click', () => navLinks.classList.remove('open')));
+
+  // Navbar shadow on scroll
+  const navbar = document.querySelector('.navbar');
+  window.addEventListener('scroll', () => {
+    navbar.style.boxShadow = window.scrollY > 20 ? '0 4px 20px rgba(26,26,46,.06)' : 'none';
+  });
+
+  // Fade-in observer
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); io.unobserve(e.target); } });
+  }, { threshold: 0.12 });
+  document.querySelectorAll('.fade-in').forEach(el => io.observe(el));
+</script>
+</body>
+</html>
